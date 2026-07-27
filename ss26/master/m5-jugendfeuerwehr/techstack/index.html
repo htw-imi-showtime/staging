@@ -333,6 +333,44 @@
      
         
         
+            
+        
+     
+        
+        
+     
+        
+        
+            
+        
+     
+        
+        
+     
+        
+        
+     
+        
+        
+            
+        
+     
+        
+        
+     
+        
+        
+            
+        
+     
+        
+        
+     
+        
+        
+     
+        
+        
      
         
         
@@ -375,39 +413,6 @@
      
         
         
-            
-        
-     
-        
-        
-            
-        
-     
-        
-        
-     
-        
-        
-     
-        
-        
-     
-        
-        
-            
-        
-     
-        
-        
-     
-        
-        
-     
-        
-        
-     
-        
-        
      
         
         
@@ -428,13 +433,13 @@
      
         
         
+     
+        
+        
+     
+        
+        
             
-        
-     
-        
-        
-     
-        
         
      
         
@@ -511,8 +516,8 @@ M5&nbsp;&nbsp;</li>
         <header class="project-header">
             <h1>
                 <span class="type">M5 Master</span>
-                ResQ: BYOD Public Display Game Framework
-             <span class="subtitle master">Lokaler Multiplayer für Messe-Crowds</span>
+                ResQ: BYOD Public Game Framework
+             <span class="subtitle master">Lokaler Multiplayer für die Warteschlange am Messestand der Jugendfeuerwehr.</span>
              <span class="underscore-spacer"></span>
             </h1>
             <section style="text-align: right;">
@@ -559,13 +564,15 @@ M5&nbsp;&nbsp;</li>
             <li >
                 <a href="/staging/ss26/master/m5-jugendfeuerwehr/">Overview</a></li>
             
-            <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/features/">Features</a></li>
+            <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/process/">Der Prozess</a></li>
             
-            <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/demo/">Demo</a></li>
+            <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/framework/">Das Framework</a></li>
             
-            <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/process/">Prozess</a></li>
+            <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/games/">Die Spiele</a></li>
             
-            <li class="active"><a href="/staging/ss26/master/m5-jugendfeuerwehr/tools/">Tools</a></li>
+            <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/testing/">Testing</a></li>
+            
+            <li class="active"><a href="/staging/ss26/master/m5-jugendfeuerwehr/techstack/">Tech-Stack</a></li>
             
             <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/team/">Team</a></li>
              
@@ -585,13 +592,15 @@ M5&nbsp;&nbsp;</li>
         <div class="dropdown-menu">
             <ul>
                 
-                <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/features/">Features</a></li>
+                <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/process/">Der Prozess</a></li>
                 
-                <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/demo/">Demo</a></li>
+                <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/framework/">Das Framework</a></li>
                 
-                <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/process/">Prozess</a></li>
+                <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/games/">Die Spiele</a></li>
                 
-                <li class="active"><a href="/staging/ss26/master/m5-jugendfeuerwehr/tools/">Tools</a></li>
+                <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/testing/">Testing</a></li>
+                
+                <li class="active"><a href="/staging/ss26/master/m5-jugendfeuerwehr/techstack/">Tech-Stack</a></li>
                 
                 <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/team/">Team</a></li>
                 
@@ -604,7 +613,9 @@ M5&nbsp;&nbsp;</li>
         
         
 
-        <section>
+        <h1 id="tech-stack">Tech-Stack</h1>
+<h2 id="wir-haben-den-stack-nach-drei-kriterien-ausgewählt-wie-schnell-ist-er-erlernbar-wie-verbreitet-ist-er-und-wie-viel-erfahrung-war-im-team-bereits-vorhanden">Wir haben den Stack nach drei Kriterien ausgewählt: Wie schnell ist er erlernbar? Wie verbreitet ist er? Und wie viel Erfahrung war im Team bereits vorhanden?</h2>
+<section>
     <h3>
         
             Backend-Entwicklung
@@ -613,8 +624,8 @@ M5&nbsp;&nbsp;</li>
     <div class="spacer"></div>
     <div class="content">
         <ul>
-<li><strong>Node.js</strong> – Serverseitige JavaScript-Laufzeitumgebung</li>
-<li><strong>Colyseus</strong> – Multiplayer-Framework für Node.js. Unterstützt u. A. bei Session-Handling, Matchmaking und State-Synchronisation über WebSockets.</li>
+<li><strong>Node.js</strong>: Serverseitige JavaScript-Laufzeitumgebung</li>
+<li><strong>Colyseus</strong>: Multiplayer-Framework für Node.js. Unterstützt u. a. bei Session-Handling, Matchmaking und State-Synchronisation über WebSockets.</li>
 </ul>
 
     </div>
@@ -629,10 +640,10 @@ M5&nbsp;&nbsp;</li>
     <div class="spacer"></div>
     <div class="content">
         <ul>
-<li><strong>Phaser.js</strong> – HTML5-Spiele-Framework für 2D-Rendering auf dem Main-Screen</li>
-<li><strong>React.js</strong> - Leichtgewichtige JavaScript Library für reaktive Benutzeroberflächen</li>
-<li><strong>shadcn/ui</strong> – Component-Library auf Basis von TailwindCSS</li>
-<li><strong>Nipple.js</strong> – JavaScript-Bibliothek zur Erstellung von virtuellen Joysticks</li>
+<li><strong>Phaser.js</strong>: HTML5-Spiele-Framework für 2D-Rendering auf dem Main-Screen</li>
+<li><strong>React.js</strong>: Leichtgewichtige JavaScript Library für reaktive Benutzeroberflächen</li>
+<li><strong>shadcn/ui</strong>: Component-Library auf Basis von TailwindCSS</li>
+<li><strong>Nipple.js</strong>: JavaScript-Bibliothek zur Erstellung von virtuellen Joysticks</li>
 </ul>
 
     </div>
@@ -647,8 +658,8 @@ M5&nbsp;&nbsp;</li>
     <div class="spacer"></div>
     <div class="content">
         <ul>
-<li><strong>GitLab</strong> – Projektmanagement und Source-Code Verwaltung</li>
-<li><strong>CI/CD &amp; Docker Registry</strong> – Automatisiertes Überprüfen der Code-Qualität sowie Bauen und Veröffentlichen von Docker-Images in FKI-Docker-Registry</li>
+<li><strong>GitLab</strong>: Projektmanagement und Source-Code-Verwaltung</li>
+<li><strong>CI/CD &amp; Docker Registry</strong>: Automatisiertes Überprüfen der Code-Qualität sowie Bauen und Veröffentlichen von Docker-Images in der FKI-Docker-Registry</li>
 </ul>
 
     </div>
@@ -663,7 +674,7 @@ M5&nbsp;&nbsp;</li>
     <div class="spacer"></div>
     <div class="content">
         <ul>
-<li><strong>Aseprite</strong> – Werkzeug für Pixel-Art-Design und -Animation. Wir haben Aseprite intensiv genutzt, um alle 2D-Sprites, Animationen und Grafiken selbst zu entwerfen.</li>
+<li><strong>Aseprite</strong>: Werkzeug für Pixel-Art-Design und -Animation. Wir haben Aseprite intensiv genutzt, um alle 2D-Sprites, Animationen und Grafiken selbst zu entwerfen.</li>
 </ul>
 
     </div>
@@ -678,7 +689,7 @@ M5&nbsp;&nbsp;</li>
     <div class="spacer"></div>
     <div class="content">
         <ul>
-<li><strong>Router</strong> – Spannt eigenes WLAN auf, in das sich Spielende einwählen, um völlig unabhängig von einer externen Internetverbindung spielen zu können.</li>
+<li><strong>Router</strong>: Spannt eigenes WLAN auf, in das sich Spielende einwählen, um völlig unabhängig von einer externen Internetverbindung spielen zu können.</li>
 </ul>
 
     </div>
@@ -693,9 +704,9 @@ M5&nbsp;&nbsp;</li>
     <div class="spacer"></div>
     <div class="content">
         <ul>
-<li><strong>Mattermost</strong> – Kommunikation mit den Projektbetreuern</li>
-<li><strong>Discord</strong> – Diente als unsere primäre Kommunikationsplattform für die täglichen Absprachen, schnellen Abstimmungen und die Koordination der Aufgabenverteilung. Außerdem wöchentliche Meetings und durch Webhooks automatisierte Benachrichtigungen für Issues und Merge-Requests durch GitLab.</li>
-<li><strong>Google Drive</strong> – Nutzten wir zur kollaborativen Erstellung und Strukturierung unserer Projektdokumentation sowie zum Austausch und zur Ablage von Dokumenten wie Protokolle und Umfrageergebnisse.</li>
+<li><strong>Mattermost</strong>: Kommunikation mit den Projektbetreuern</li>
+<li><strong>Discord</strong>: Diente als unsere primäre Kommunikationsplattform für die täglichen Absprachen, schnellen Abstimmungen und die Koordination der Aufgabenverteilung. Außerdem wöchentliche Meetings und durch Webhooks automatisierte Benachrichtigungen für Issues und Merge-Requests durch GitLab.</li>
+<li><strong>Google Drive</strong>: Nutzten wir zur kollaborativen Erstellung und Strukturierung unserer Projektdokumentation sowie zum Austausch und zur Ablage von Dokumenten wie Protokollen und Umfrageergebnissen.</li>
 </ul>
 
     </div>

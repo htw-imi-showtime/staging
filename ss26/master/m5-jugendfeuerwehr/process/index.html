@@ -333,6 +333,44 @@
      
         
         
+            
+        
+     
+        
+        
+     
+        
+        
+            
+        
+     
+        
+        
+     
+        
+        
+     
+        
+        
+            
+        
+     
+        
+        
+     
+        
+        
+            
+        
+     
+        
+        
+     
+        
+        
+     
+        
+        
      
         
         
@@ -375,39 +413,6 @@
      
         
         
-            
-        
-     
-        
-        
-            
-        
-     
-        
-        
-     
-        
-        
-     
-        
-        
-     
-        
-        
-            
-        
-     
-        
-        
-     
-        
-        
-     
-        
-        
-     
-        
-        
      
         
         
@@ -428,13 +433,13 @@
      
         
         
+     
+        
+        
+     
+        
+        
             
-        
-     
-        
-        
-     
-        
         
      
         
@@ -511,8 +516,8 @@ M5&nbsp;&nbsp;</li>
         <header class="project-header">
             <h1>
                 <span class="type">M5 Master</span>
-                ResQ: BYOD Public Display Game Framework
-             <span class="subtitle master">Lokaler Multiplayer für Messe-Crowds</span>
+                ResQ: BYOD Public Game Framework
+             <span class="subtitle master">Lokaler Multiplayer für die Warteschlange am Messestand der Jugendfeuerwehr.</span>
              <span class="underscore-spacer"></span>
             </h1>
             <section style="text-align: right;">
@@ -559,13 +564,15 @@ M5&nbsp;&nbsp;</li>
             <li >
                 <a href="/staging/ss26/master/m5-jugendfeuerwehr/">Overview</a></li>
             
-            <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/features/">Features</a></li>
+            <li class="active"><a href="/staging/ss26/master/m5-jugendfeuerwehr/process/">Der Prozess</a></li>
             
-            <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/demo/">Demo</a></li>
+            <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/framework/">Das Framework</a></li>
             
-            <li class="active"><a href="/staging/ss26/master/m5-jugendfeuerwehr/process/">Prozess</a></li>
+            <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/games/">Die Spiele</a></li>
             
-            <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/tools/">Tools</a></li>
+            <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/testing/">Testing</a></li>
+            
+            <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/techstack/">Tech-Stack</a></li>
             
             <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/team/">Team</a></li>
              
@@ -585,13 +592,15 @@ M5&nbsp;&nbsp;</li>
         <div class="dropdown-menu">
             <ul>
                 
-                <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/features/">Features</a></li>
+                <li class="active"><a href="/staging/ss26/master/m5-jugendfeuerwehr/process/">Der Prozess</a></li>
                 
-                <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/demo/">Demo</a></li>
+                <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/framework/">Das Framework</a></li>
                 
-                <li class="active"><a href="/staging/ss26/master/m5-jugendfeuerwehr/process/">Prozess</a></li>
+                <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/games/">Die Spiele</a></li>
                 
-                <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/tools/">Tools</a></li>
+                <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/testing/">Testing</a></li>
+                
+                <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/techstack/">Tech-Stack</a></li>
                 
                 <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/team/">Team</a></li>
                 
@@ -604,20 +613,105 @@ M5&nbsp;&nbsp;</li>
         
         
 
-        <section>
+        <h1 id="der-prozess">Der Prozess</h1>
+<h2 id="unsere-aufgabe-war-es-die-wartezeit-am-messestand-der-jugendfeuerwehr-durch-ein-public-game-zu-verkürzen-im-laufe-der-entwicklung-und-nach-den-ersten-praxistests-wurde-uns-jedoch-klar-dass-darin-noch-viel-mehr-potenzial-steckt-deshalb-haben-wir-aus-dem-ursprünglichen-spielkonzept-ein-eigenständiges-framework-gebaut-in-das-sich-flexibel-neue-minispiele-einbinden-lassen">Unsere Aufgabe war es, die Wartezeit am Messestand der Jugendfeuerwehr durch ein Public Game zu verkürzen. Im Laufe der Entwicklung und nach den ersten Praxistests wurde uns jedoch klar, dass darin noch viel mehr Potenzial steckt. Deshalb haben wir aus dem ursprünglichen Spielkonzept ein eigenständiges Framework gebaut, in das sich flexibel neue Minispiele einbinden lassen.</h2>
+<pre class="mermaid">flowchart TB
+    %% Visuelle Themes & Styles
+    classDef startPhase fill:#1e293b,stroke:#ff4d4d,stroke-width:2px,color:#ffffff,rx:6px,ry:6px;
+    classDef researchPhase fill:#1e293b,stroke:#ff7a00,stroke-width:2px,color:#ffffff,rx:6px,ry:6px;
+    classDef conceptPhase fill:#1e293b,stroke:#ffc107,stroke-width:2px,color:#ffffff,rx:6px,ry:6px;
+    classDef devPhase fill:#1e293b,stroke:#0066ff,stroke-width:2px,color:#ffffff,rx:6px,ry:6px;
+    classDef testPhase fill:#1e293b,stroke:#00f2fe,stroke-width:2px,color:#ffffff,rx:6px,ry:6px;
+    classDef milestonePhase fill:#1e293b,stroke:#00e676,stroke-width:2px,color:#ffffff,rx:6px,ry:6px;
+
+    %% Subgraph Styling (Transparent)
+    style PROCESS fill:none,stroke:#475569,stroke-width:0px,color:#3e2d4a,rx:8px;
+
+    %% Nodes
+    subgraph PROCESS ["<b>PROJEKTVERLAUF & ENTWICKLUNGSPHASEN</b>"]
+        direction TB
+
+        A["<b>Herausforderung</b><br/>• Kinder warten am Messestand der Jugendfeuerwehr"]
+        B["<b>Interviews in Luckenwalde</b><br/>• Wünsche & Anforderungen ermitteln<br/>• Verfügbarkeit von Handys prüfen"]
+        C["<b>Recherche</b><br/>• Vergleichbare Spiele & Interaktionsformen"]
+        D["<b>Konzeption</b><br/>• 11 Spielideen entwickelt"]
+        F["<b>Wassermarsch v0.0.1</b><br/>• Erstes Spiel als Prototyp"]
+        G["<b>1. Nutzer-Test</b><br/>• Erprobung bei der Jugendfeuerwehr"]
+        H["<b>Entwicklung Framework</b><br/>• Basis-Architektur aufbauen"]
+
+        I["<b>Entwicklung weitere Spiele</b><br/>• Lösch-Quiz<br/>• Feuerwehr-Memory<br/>• Schlauchstaffel"]
+        J["<b>Wassermarsch v0.0.2</b><br/>• Weiterentwicklung Spiel 1"]
+
+        N["<b>Validierung des Frameworks</b><br/>• Überprüfung der Modul-Architektur"]
+        L["<b>2. Nutzer-Test</b><br/>• Feedback von IMI-Studierenden"]
+        M["<b>3. Nutzer-Test</b><br/>• Erneute Erprobung bei der Jugendfeuerwehr"]
+
+        Q["<b>Wassermarsch v0.0.3</b><br/>• Finale Überarbeitung Spiel 1"]
+        O["<b>Stand heute</b><br/>• ResQ-Framework mit vier fertigen Spielen"]
+        P["<b>Ausblick</b><br/>• Neue Spiele einfach andocken"]
+    end
+
+    %% Ablauf-Verbindungen
+    A ==> B
+    B ==> C
+    C ==> D
+    D ==> F
+    F ==> G
+    G ==> H
+
+    %% Parallele Stränge aus H
+    H --> I
+    H --> J
+
+    I --> N
+    J --> L
+    L --> M
+    M --> Q
+
+    N ==> O
+    Q ==> O
+    O -. "Zukünftige Erweiterung" .-> P
+
+    %% Class Assignments
+    class A startPhase;
+    class B,C researchPhase;
+    class D conceptPhase;
+    class F,H,I,J,Q devPhase;
+    class G,L,M,N testPhase;
+    class O,P milestonePhase;
+
+    %% Link Styling
+    linkStyle 0,1,2,3,4,5 stroke:#94a3b8,stroke-width:2px;
+    linkStyle 6,7 stroke:#0066ff,stroke-width:2px;
+    linkStyle 8 stroke:#0066ff,stroke-width:2px;
+    linkStyle 9,10,11 stroke:#00f2fe,stroke-width:2px;
+    linkStyle 12,13 stroke:#00e676,stroke-width:2px;
+    linkStyle 14 stroke:#00e676,stroke-width:2px,stroke-dasharray: 4 4;
+</pre>
+
+  <section>
     <h3>
         
-            Research &amp; Nutzertests
+            Phase 1: Interviews
         
     </h3>
     <div class="spacer"></div>
     <div class="content">
-        <p>Ein zentraler Baustein unseres Konzepts und der Entwicklung des ResQ-Frameworks war die direkte und praxisnahe Zusammenarbeit mit der Feuerwehr. Um ein System zu schaffen, das Jugendliche wirklich begeistert und gleichzeitig auf Messen robust funktioniert, waren wir insgesamt dreimal direkt vor Ort bei der <strong>Freiwilligen Jugendfeuerwehr Luckenwalde</strong>:</p>
+        <p>Beim ersten Termin bei der Jugendfeuerwehr Luckenwalde haben wir leitfadengeführte Interviews mit kleinen Gruppen von 2 bis 3 Kindern und Jugendlichen (10 bis 15 Jahre) durchgeführt, um ihre Wünsche, Ideen und Anforderungen aufzunehmen.</p>
+<p>Drei Erkenntnisse haben unser Projekt von Beginn an geprägt:</p>
 <ul>
-<li><strong>Erster Besuch (Anforderungsanalyse &amp; Interviews):</strong> Ganz am Anfang der Projektphase besuchten wir die Freiwillige Jugendfeuerwehr Luckenwalde, um die Projektidee vorzustellen und qualitative Interviews mit den Jugendlichen zu führen. Dadurch konnten wir die genauen Wünsche und Vorkenntnisse direkt in unsere Planung einbeziehen.</li>
-<li><strong>Zweiter Besuch (Erster Prototypen-Test):</strong> Nach der Implementierung unseres ersten spielbaren Prototyps führten wir einen ersten Nutzertest mit den Jugendlichen in Luckenwalde durch. Dies hat uns geholfen unsere Spielidee zu validieren und weitere Vorschläge aufzunehmen.</li>
-<li><strong>Dritter Besuch (Finaler Test &amp; Validation):</strong> Kurz vor der Fertigstellung führten wir einen zweiten Nutzertest durch. Dabei konnten wir die Stabilität unseres Frameworks und weitere Features anhand einer weiteren Gruppe Jugendlicher validieren.</li>
+<li><strong>Eigenes Handy vorhanden:</strong> Fast alle Kinder besitzen ein Smartphone. Das hat unseren Bring-Your-Own-Device-Ansatz (BYOD) gestützt.</li>
+<li><strong>Miteinander statt allein:</strong> Die Kinder wollen gemeinsam oder gegeneinander spielen – reine Singleplayer-Spiele machen auf Dauer wenig Spaß.</li>
+<li><strong>Gewohnte Steuerung:</strong> Bedienelemente wie digitale Joysticks kennen die Kinder bereits bestens aus Spielen wie Brawl Stars, Fortnite oder Animal Crossing.</li>
 </ul>
+<p>Der größte konkrete Spielwunsch: Brandbekämpfung.</p>
+<p>Zusätzlich gab es ein paar feste Rahmenbedingungen von unseren Betreuern:</p>
+<ul>
+<li>Keine aktive Internetverbindung nötig (reines lokales Netz)</li>
+<li>Einfacher Drop-In und Drop-Out für wechselnde Gruppen</li>
+<li>Geeignet für große Gruppen am Messestand</li>
+</ul>
+
     </div>
 </section>
 
@@ -636,17 +730,103 @@ M5&nbsp;&nbsp;</li>
 <section>
     <h3>
         
-            Herausforderungen &amp; Lösungen
+            Phase 2: Recherche
         
     </h3>
     <div class="spacer"></div>
     <div class="content">
-        <p>Hier sind einige der größten technischen und konzeptionellen Herausforderungen, die wir im Laufe des Projekts gelöst haben:</p>
-<h2 id="captive-portal">Captive Portal</h2>
-<p>Unser ursprünglicher Plan, die Spielenden über ein automatisiertes Captive Portal direkt nach der Verbindung mit dem WLAN ins Spiel zu leiten, scheiterte an unzureichender Hardware-Verfügbarkeit. Als Lösung entwickelten wir einen zweistufigen Workflow: Zuerst verbinden sich die Spielenden manuell mit dem WLAN, danach kann der QR-Code zum Spielbeitritt gescannt werden.</p>
-<h2 id="abstraktion-der-game-loop">Abstraktion der Game-Loop</h2>
-<p>Das Refactoring des ursprünglichen Spielcodes in ein wiederverwendbares Framework war eine enorme Herausforderung. Wir mussten die gesamte Spiellogik in ein modulares System aufteilen, bei dem die Verbindungs- und Session-Verwaltung generische Ereignisse an unabhängig ladbare Game-Scenes weitergibt. Dies stellt sicher, dass in Zukunft beliebige neue Minispiele mit minimalem Aufwand integriert werden können.</p>
+        <p>Anschließend haben wir vergleichbare Titel im Bereich Public Games sowie Feuerwehr-Spiele analysiert. Dazu gehörten unter anderem Kahoot, Terra-2042, ein Skribbl.io-Klon, ein Online-Escape-Game zur Brandschutzerziehung sowie jeweils zehn Spiele von GamesforCrowds und Gaming Couch.</p>
+<p>Parallel dazu haben wir mögliche Interaktionsformen auf dem Smartphone evaluiert und in ersten Prototyping-Ansätzen erprobt. Dabei untersuchten wir unter anderem die Einbindung virtueller Joysticks für ein vertrautes Controller-Gefühl, den Zugriff auf Gyroskop-Sensoren zur Bewegungssteuerung sowie auditives Feedback. Ziel war es, die Bedienung für das Messe-Setting so intuitiv wie möglich zu gestalten.</p>
 
+    </div>
+</section>
+
+<section>
+    <h3>
+        
+            Phase 3: Konzeption und die Entscheidung
+        
+    </h3>
+    <div class="spacer"></div>
+    <div class="content">
+        <p>Aus den Interviews und der Recherche sind insgesamt <strong>11 Spielideen</strong> entstanden. Um direkt ins Tun zu kommen und eine erste funktionsfähige Lösung zu haben, haben wir uns für die Umsetzung einer konkreten Idee entschieden: Wassermarsch.</p>
+<h2 id="wassermarsch">Wassermarsch</h2>
+<p>Wassermarsch hat alle wichtigen Kriterien auf einmal abgedeckt: Es greift den Wunsch nach Brandbekämpfung auf, lässt sich kooperativ wie auch kompetitiv spielen, läuft rundenbasiert mit schnellem Drop-In und Drop-Out und testet genau die gewünschte Steuerung per Joystick und Button.</p>
+
+    </div>
+</section>
+
+<section>
+    <h3>
+        
+            Phase 4: Wassermarsch v0.0.1
+        
+    </h3>
+    <div class="spacer"></div>
+    <div class="content">
+        Die erste Version stand als klassischer Prototyp: Ein MainScreen für den großen Bildschirm, beliebig viele Smartphones als Controller via QR-Code-Scan, eine funktionierende Game-Loop sowie erste Grafik-Assets und Kollisionen.
+    </div>
+</section>
+
+<section>
+    <h3>
+        
+            Phase 5: Beta-Test in Luckenwalde
+        
+    </h3>
+    <div class="spacer"></div>
+    <div class="content">
+        <p>Mit der Version v0.0.1 ging es zurück nach Luckenwalde. Wir wollten drei Dinge wissen: Funktioniert die Spielidee? Passt die Steuerung? Und wie stabil läuft die Verbindung unter echten Bedingungen?</p>
+<p>Der Test hat die Spielidee zwar voll bestätigt, zeigte aber auch Schwachstellen: Bei vielen Geräten gab es Verbindungsprobleme, und die Steuerung brauchte noch etwas Erklärung. Als Konsequenz haben wir die Sensor-Toleranz des Joysticks angepasst und das Session-Handling im Backend optimiert, um Verbindungsabbrüche beim Ein- und Aussteigen nahtlos abzufangen.</p>
+
+    </div>
+</section>
+
+<section>
+    <h3>
+        
+            Phase 6: Umstellung auf das Framework
+        
+    </h3>
+    <div class="spacer"></div>
+    <div class="content">
+        <p>Nach dem Beta-Test wurde uns klar: Ein einzelnes Spiel reicht auf Dauer nicht aus. Ein Messestand braucht Abwechslung, damit die Kinder auch beim zweiten oder dritten Besuch wiederkommen. Außerdem passt je nach Event – ob Stadtfest oder Tag der offenen Tür – ein anderes Spiel besser.</p>
+<p>Deshalb haben wir den Kurs erweitert: Aus Wassermarsch sollte kein Einzelprojekt bleiben, sondern das erste Modul einer ganzen Plattform werden.</p>
+<p>Es folgte die aufwendigste Phase des Projekts: Wir haben Wassermarsch komplett entkoppelt. Alles Generische – QR-Verbindung, Session-Handling, Scoring, Timer, Leaderboard und Screen-Management – haben wir in ein eigenständiges Framework überführt. Wassermarsch wurde damit zum ersten Minispiel-Modul, und aus unseren restlichen 11 Ideen wurde ein Backlog für zukünftige Spiele.</p>
+
+    </div>
+</section>
+
+<section>
+    <h3>
+        
+            Phase 7: Zwei Stränge
+        
+    </h3>
+    <div class="spacer"></div>
+    <div class="content">
+        <p>Ab hier lief die Entwicklung zweigleisig:</p>
+<ol>
+<li>
+<p><strong>Entwicklung weiterer Spiele:</strong> Um zu beweisen, dass unser Framework flexibel funktioniert, haben wir drei neue Minispiele entwickelt (Lösch-Quiz, Feuerwehr-Memory und Schlauchstaffel).</p>
+</li>
+<li>
+<p><strong>Weiterentwicklung von Wassermarsch:</strong> Parallel bekam Wassermarsch in Version v0.0.2 eine richtige Map, neue Assets sowie Animationen für Punktegewinne, Punkteverluste und Kollisionen.</p>
+</li>
+</ol>
+
+    </div>
+</section>
+
+<section>
+    <h3>
+        
+            Phase 8: Validierung
+        
+    </h3>
+    <div class="spacer"></div>
+    <div class="content">
+        In der Validierungsphase liefen beide Stränge wieder zusammen: Das Framework hat sich durch die Einbindung der drei neuen Spiele bewährt, während Wassermarsch und die weiteren Module in Nutzertests auf Herz und Nieren geprüft wurden. Details dazu finden sich auf der Testing-Seite.
     </div>
 </section>
 
@@ -676,6 +856,11 @@ M5&nbsp;&nbsp;</li>
     <img src="https://htw-imi-showtime.github.io/staging/img/htw-logo.png" alt="HTW Logo">
 
 </footer>
+
+            <script type="module">
+            import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.esm.min.mjs';
+            mermaid.initialize({ startOnLoad: true });
+        </script>
 
     </body>
 </html>

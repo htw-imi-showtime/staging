@@ -333,6 +333,44 @@
      
         
         
+            
+        
+     
+        
+        
+     
+        
+        
+            
+        
+     
+        
+        
+     
+        
+        
+     
+        
+        
+            
+        
+     
+        
+        
+     
+        
+        
+            
+        
+     
+        
+        
+     
+        
+        
+     
+        
+        
      
         
         
@@ -375,39 +413,6 @@
      
         
         
-            
-        
-     
-        
-        
-            
-        
-     
-        
-        
-     
-        
-        
-     
-        
-        
-     
-        
-        
-            
-        
-     
-        
-        
-     
-        
-        
-     
-        
-        
-     
-        
-        
      
         
         
@@ -428,13 +433,13 @@
      
         
         
+     
+        
+        
+     
+        
+        
             
-        
-     
-        
-        
-     
-        
         
      
         
@@ -511,8 +516,8 @@ M5&nbsp;&nbsp;</li>
         <header class="project-header">
             <h1>
                 <span class="type">M5 Master</span>
-                ResQ: BYOD Public Display Game Framework
-             <span class="subtitle master">Lokaler Multiplayer für Messe-Crowds</span>
+                ResQ: BYOD Public Game Framework
+             <span class="subtitle master">Lokaler Multiplayer für die Warteschlange am Messestand der Jugendfeuerwehr.</span>
              <span class="underscore-spacer"></span>
             </h1>
             <section style="text-align: right;">
@@ -559,13 +564,15 @@ M5&nbsp;&nbsp;</li>
             <li >
                 <a href="/staging/ss26/master/m5-jugendfeuerwehr/">Overview</a></li>
             
-            <li class="active"><a href="/staging/ss26/master/m5-jugendfeuerwehr/features/">Features</a></li>
+            <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/process/">Der Prozess</a></li>
             
-            <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/demo/">Demo</a></li>
+            <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/framework/">Das Framework</a></li>
             
-            <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/process/">Prozess</a></li>
+            <li class="active"><a href="/staging/ss26/master/m5-jugendfeuerwehr/games/">Die Spiele</a></li>
             
-            <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/tools/">Tools</a></li>
+            <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/testing/">Testing</a></li>
+            
+            <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/techstack/">Tech-Stack</a></li>
             
             <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/team/">Team</a></li>
              
@@ -585,13 +592,15 @@ M5&nbsp;&nbsp;</li>
         <div class="dropdown-menu">
             <ul>
                 
-                <li class="active"><a href="/staging/ss26/master/m5-jugendfeuerwehr/features/">Features</a></li>
+                <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/process/">Der Prozess</a></li>
                 
-                <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/demo/">Demo</a></li>
+                <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/framework/">Das Framework</a></li>
                 
-                <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/process/">Prozess</a></li>
+                <li class="active"><a href="/staging/ss26/master/m5-jugendfeuerwehr/games/">Die Spiele</a></li>
                 
-                <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/tools/">Tools</a></li>
+                <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/testing/">Testing</a></li>
+                
+                <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/techstack/">Tech-Stack</a></li>
                 
                 <li ><a href="/staging/ss26/master/m5-jugendfeuerwehr/team/">Team</a></li>
                 
@@ -604,54 +613,76 @@ M5&nbsp;&nbsp;</li>
         
         
 
-        <section>
-    <h3>
-        
-            Modulares Design
-        
-    </h3>
-    <div class="spacer"></div>
-    <div class="content">
-        Die Kernarchitektur unseres Frameworks basiert auf einer Trennung des Spielgeschehens auf dem Main-Screen, der Eingabemethoden auf den Device-Screens und der Spiellogik auf dem Server. Durch die Loose-Coupling-Architektur ist das System extrem flexibel: Neue Spielideen, Spielregeln, grafische Benutzeroberflächen sowie Eingabemethoden können als eigenständige wiederverwendbare Module implementiert und in das ResQ-Framework integriert werden.
-    </div>
-</section>
+        <h1 id="die-spiele">Die Spiele</h1>
+<h2 id="heading"></h2>
+<h3 id="wassermarsch">Wassermarsch</h3>
+<p>Brandbekämpfung auf Zeit: Die Spielerinnen und Spieler steuern ihre Figuren über das Spielfeld, füllen ihr Wasser an den Feuerwehrautos auf und löschen damit aufpoppende Brände. Jedes gelöschte Feuer bringt Punkte. Wer jedoch mit anderen zusammenstößt, verliert Wasser und kassiert Minuspunkte.
 
-<section>
-    <h3>
-        
-            BYOD
-        
-    </h3>
-    <div class="spacer"></div>
-    <div class="content">
-        Mitspielende treten dem Spielgeschehen jederzeit über einen QR-Code mit ihrem eigenen Smartphone bei. Da ResQ im Browser läuft, ist keine zusätzliche Software nötig.
-    </div>
-</section>
 
-<section>
-    <h3>
-        
-            Session-Management
-        
-    </h3>
-    <div class="spacer"></div>
-    <div class="content">
-        Das ResQ-Framework verwaltet die Verbindung aller Geräte automatisch. Sobald Mitspielende das Spiel verlassen oder die Netzwerkverbindung abbricht, greift ein Time-to-Live-Mechanismus, der inaktive Mitspielende automatisch entfernt. Neue Spielende können jederzeit mitten im laufenden Spiel beitreten, während ausscheidende Spielende das Spielgeschehen nicht blockieren.
-    </div>
-</section>
+    
+    
 
-<section>
-    <h3>
-        
-            Lokaler Multiplayer
-        
-    </h3>
-    <div class="spacer"></div>
-    <div class="content">
-        Der synchronisierte Spielzustand wird zwischen Server und Clients abgeglichen. Dank der performanten Implementierung mit Colyseus können zahlreiche Spielende gleichzeitig auf demselben Bildschirm agieren, ohne dass es zu spürbaren Latenzen oder Rucklern kommt. Dies garantiert eine flüssige Spielbarkeit, die besonders bei schnellen Spielen wie <em>Wassermarsch</em> entscheidend ist.
-    </div>
-</section>
 
+
+<div class="mediathek-embed">
+
+<div class="mediathek-player">
+<img src = "https://htw-imi-showtime.github.io/staging/img/16x9.png" alt="video placeholder">
+<iframe src="https://mediathek.htw-berlin.de/media/embed?key=e0ac335472fe64a409e5b43ca09a4203&responsive=true&autoplay=false&t=0" frameborder="0" allowfullscreen="allowfullscreen" allowtransparency="true" scrolling="no"></iframe>
+</div>
+</div>
+</p>
+<h3 id="feuerwehr-memory">Feuerwehr-Memory</h3>
+<p>Zwei Teams treten gegeneinander an, um verdeckte Feuerwehr-Motive auf dem zentralen Spielfeld aufzudecken und passende Bildpaare zu finden. Die Mehrheit der Stimmen innerhalb eines Teams entscheidet dynamisch darüber, welche Karten als Nächstes umgedreht werden.
+
+
+    
+    
+
+
+
+<div class="mediathek-embed">
+
+<div class="mediathek-player">
+<img src = "https://htw-imi-showtime.github.io/staging/img/16x9.png" alt="video placeholder">
+<iframe src="https://mediathek.htw-berlin.de/media/embed?key=8249f1135935db18ab900b75990c00a5&responsive=true&autoplay=false&t=0" frameborder="0" allowfullscreen="allowfullscreen" allowtransparency="true" scrolling="no"></iframe>
+</div>
+</div>
+</p>
+<h3 id="lösch-quiz">Lösch-Quiz</h3>
+<p>Im Lösch-Quiz antworten alle Teilnehmenden gleichzeitig auf Wissensfragen rund um die Feuerwehr und das richtige Verhalten im Brandfall. Für jede korrekte Antwort gibt es Punkte und wer besonders schnell reagiert, sichert sich zusätzlich einen Geschwindigkeitsbonus.
+
+
+    
+    
+
+
+
+<div class="mediathek-embed">
+
+<div class="mediathek-player">
+<img src = "https://htw-imi-showtime.github.io/staging/img/16x9.png" alt="video placeholder">
+<iframe src="https://mediathek.htw-berlin.de/media/embed?key=7f7b5536bb1eb7dd97c94d188f8ec417&responsive=true&autoplay=false&t=0" frameborder="0" allowfullscreen="allowfullscreen" allowtransparency="true" scrolling="no"></iframe>
+</div>
+</div>
+</p>
+<h3 id="schlauchstaffel">Schlauchstaffel</h3>
+<p>Zwei Teams treten gegeneinander an und müssen gemeinsam Wasser durch einen leckenden Schlauch pumpen.
+
+
+    
+    
+
+
+
+<div class="mediathek-embed">
+
+<div class="mediathek-player">
+<img src = "https://htw-imi-showtime.github.io/staging/img/16x9.png" alt="video placeholder">
+<iframe src="https://mediathek.htw-berlin.de/media/embed?key=ec6be13add2e5f8c0049c7f127fcd86a&responsive=true&autoplay=false&t=0" frameborder="0" allowfullscreen="allowfullscreen" allowtransparency="true" scrolling="no"></iframe>
+</div>
+</div>
+</p>
 
     </main>
 <footer>

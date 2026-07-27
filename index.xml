@@ -106,6 +106,13 @@
       <description>Tech Stack Unity Unity (v. 6.2) is a cross-platform game engine that provides a wide range of game development resources, including assets, game objects, and C#. It supports both 2D and 3D game development and offers web builds, making it an excellent option for small projects due to its free usage policy.&#xA;GitHub GitHub is a web-based platform for hosting Git repositories, offering collaborative tools like pull requests, issues, code reviews and CI/CD integrations and is free for small teams.</description>
     </item>
     <item>
+      <title>Der Prozess</title>
+      <link>https://htw-imi-showtime.github.io/staging/ss26/master/m5-jugendfeuerwehr/process/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://htw-imi-showtime.github.io/staging/ss26/master/m5-jugendfeuerwehr/process/</guid>
+      <description>Der Prozess Unsere Aufgabe war es, die Wartezeit am Messestand der Jugendfeuerwehr durch ein Public Game zu verkürzen. Im Laufe der Entwicklung und nach den ersten Praxistests wurde uns jedoch klar, dass darin noch viel mehr Potenzial steckt. Deshalb haben wir aus dem ursprünglichen Spielkonzept ein eigenständiges Framework gebaut, in das sich flexibel neue Minispiele einbinden lassen. flowchart TB %% Visuelle Themes &amp; Styles classDef startPhase fill:#1e293b,stroke:#ff4d4d,stroke-width:2px,color:#ffffff,rx:6px,ry:6px; classDef researchPhase fill:#1e293b,stroke:#ff7a00,stroke-width:2px,color:#ffffff,rx:6px,ry:6px; classDef conceptPhase fill:#1e293b,stroke:#ffc107,stroke-width:2px,color:#ffffff,rx:6px,ry:6px; classDef devPhase fill:#1e293b,stroke:#0066ff,stroke-width:2px,color:#ffffff,rx:6px,ry:6px; classDef testPhase fill:#1e293b,stroke:#00f2fe,stroke-width:2px,color:#ffffff,rx:6px,ry:6px; classDef milestonePhase fill:#1e293b,stroke:#00e676,stroke-width:2px,color:#ffffff,rx:6px,ry:6px; %% Subgraph Styling (Transparent) style PROCESS fill:none,stroke:#475569,stroke-width:0px,color:#3e2d4a,rx:8px; %% Nodes subgraph PROCESS [&#34;</description>
+    </item>
+    <item>
       <title>Details</title>
       <link>https://htw-imi-showtime.github.io/staging/ss25/master/m1-directors-cut-360/details/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -118,13 +125,6 @@
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://htw-imi-showtime.github.io/staging/ss25/master/m5-fun-with-programming/features/</guid>
       <description>General This e-learning unit is designed for English-speaking first-semester students enrolled in a media and computing program. It teaches the fundamentals of Java programming in a creative and engaging way. Instead of traditional, dry exercises, students are guided through a magical storyline where programming concepts are explained using potions, magical capes, wands, and other fantasy elements. To ensure long-term usability, all learning content is managed via a connected headless CMS, allowing professors and students to adapt and expand the platform beyond the semester.</description>
-    </item>
-    <item>
-      <title>Features</title>
-      <link>https://htw-imi-showtime.github.io/staging/ss26/master/m5-jugendfeuerwehr/features/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://htw-imi-showtime.github.io/staging/ss26/master/m5-jugendfeuerwehr/features/</guid>
-      <description>Modulares Design Die Kernarchitektur unseres Frameworks basiert auf einer Trennung des Spielgeschehens auf dem Main-Screen, der Eingabemethoden auf den Device-Screens und der Spiellogik auf dem Server. Durch die Loose-Coupling-Architektur ist das System extrem flexibel: Neue Spielideen, Spielregeln, grafische Benutzeroberflächen sowie Eingabemethoden können als eigenständige wiederverwendbare Module implementiert und in das ResQ-Framework integriert werden. BYOD Mitspielende treten dem Spielgeschehen jederzeit über einen QR-Code mit ihrem eigenen Smartphone bei. Da ResQ im Browser läuft, ist keine zusätzliche Software nötig.</description>
     </item>
     <item>
       <title>Future</title>
@@ -218,11 +218,11 @@
       <description>Moodle&amp;#39;s Documentation In the early stages of the project we found that Moodle’s official plugin documentation was incomplete and occasionally outdated. This issue complicated our analysis of the platform architecture and the placement of our own plugins. We therefore had to take a look at existing plugins and figure out the structure ourselves. Due to challenges encountered with the documentation, a non-standard plugin was found that delivered some of the intended features later in the project.</description>
     </item>
     <item>
-      <title>Demo</title>
-      <link>https://htw-imi-showtime.github.io/staging/ss26/master/m5-jugendfeuerwehr/demo/</link>
+      <title>Das Framework</title>
+      <link>https://htw-imi-showtime.github.io/staging/ss26/master/m5-jugendfeuerwehr/framework/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://htw-imi-showtime.github.io/staging/ss26/master/m5-jugendfeuerwehr/demo/</guid>
-      <description> Wassermarsch Demo Memory Demo Lösch-Quiz Demo </description>
+      <guid>https://htw-imi-showtime.github.io/staging/ss26/master/m5-jugendfeuerwehr/framework/</guid>
+      <description>Das Framework ResQ nimmt einem Spiel alles ab, was nichts mit dem Spiel zu tun hat. flowchart TB %% Visual Theme &amp; Styles classDef tvScreen fill:#1e293b,stroke:#00f2fe,stroke-width:2px,color:#ffffff,rx:6px,ry:6px; classDef mobileController fill:#1e293b,stroke:#ff7a00,stroke-width:2px,color:#ffffff,rx:6px,ry:6px; classDef backendServer fill:#1e293b,stroke:#0066ff,stroke-width:2px,color:#ffffff,rx:6px,ry:6px; classDef dataState fill:#1e293b,stroke:#00e676,stroke-width:2px,color:#ffffff,rx:6px,ry:6px; %% Subgraph Styling (Transparent) style CLIENTS fill:none,stroke:#475569,stroke-width:1.5px,color:#3e2d4a,rx:8px; style SERVER fill:none,stroke:#475569,stroke-width:1.5px,color:#3e2d4a,rx:8px; style DATA fill:none,stroke:#475569,stroke-width:1.5px,color:#3e2d4a,rx:8px; %% Nodes &amp; Subgraphs subgraph CLIENTS [&#34;FRONTEND CLIENTS&#34;] direction TB MainScreen[&#34;Main Screen (TV / Host)• Zeigt das Spiel &amp; Bestenliste• Zeigt Raum-Code &amp; QR-Code&#34;</description>
     </item>
     <item>
       <title>Features</title>
@@ -253,13 +253,6 @@
       <description>Research &amp;amp; Conception Research&#xA;We started with a review of academic work on political data visualization and civic tech to ground the project in established practices. In parallel, we evaluated the abgeordnetenwatch.de API to assess data structure, coverage, and long-term viability.&#xA;Conception&#xA;Insights from research fed into collaborative ideation sessions. Using Miro, we mapped user goals and exploration paths, tested different interaction concepts, and translated them into low-fidelity sketches that defined the initial direction of the platform.</description>
     </item>
     <item>
-      <title>Prozess</title>
-      <link>https://htw-imi-showtime.github.io/staging/ss26/master/m5-jugendfeuerwehr/process/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://htw-imi-showtime.github.io/staging/ss26/master/m5-jugendfeuerwehr/process/</guid>
-      <description>Research &amp;amp; Nutzertests Ein zentraler Baustein unseres Konzepts und der Entwicklung des ResQ-Frameworks war die direkte und praxisnahe Zusammenarbeit mit der Feuerwehr. Um ein System zu schaffen, das Jugendliche wirklich begeistert und gleichzeitig auf Messen robust funktioniert, waren wir insgesamt dreimal direkt vor Ort bei der Freiwilligen Jugendfeuerwehr Luckenwalde:&#xA;Erster Besuch (Anforderungsanalyse &amp;amp; Interviews): Ganz am Anfang der Projektphase besuchten wir die Freiwillige Jugendfeuerwehr Luckenwalde, um die Projektidee vorzustellen und qualitative Interviews mit den Jugendlichen zu führen.</description>
-    </item>
-    <item>
       <title>Tools</title>
       <link>https://htw-imi-showtime.github.io/staging/ss25/master/m5-fun-with-programming/tools/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -272,6 +265,13 @@
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://htw-imi-showtime.github.io/staging/ws25/master/m4-bundesecho/tools/</guid>
       <description>Concept, Design &amp;amp; Version Control Miro&#xA;Used during early project phases for collaborative brainstorming, idea mapping, and documenting conceptual decisions.&#xA;Figma&#xA;Served as the central design tool for UI concepts, component libraries, style guides, and the final high-fidelity interface.&#xA;Diagrams.net&#xA;Used to model the database structure through entity-relationship diagrams.&#xA;Postman&#xA;Primary tool for testing, validating, and debugging API endpoints during backend development.&#xA;Hugging Face&#xA;Used for researching and evaluating NLP and embedding models for data augmentation and RAG experiments.</description>
+    </item>
+    <item>
+      <title>Die Spiele</title>
+      <link>https://htw-imi-showtime.github.io/staging/ss26/master/m5-jugendfeuerwehr/games/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://htw-imi-showtime.github.io/staging/ss26/master/m5-jugendfeuerwehr/games/</guid>
+      <description>Die Spiele Wassermarsch Brandbekämpfung auf Zeit: Die Spielerinnen und Spieler steuern ihre Figuren über das Spielfeld, füllen ihr Wasser an den Feuerwehrautos auf und löschen damit aufpoppende Brände. Jedes gelöschte Feuer bringt Punkte. Wer jedoch mit anderen zusammenstößt, verliert Wasser und kassiert Minuspunkte. Feuerwehr-Memory Zwei Teams treten gegeneinander an, um verdeckte Feuerwehr-Motive auf dem zentralen Spielfeld aufzudecken und passende Bildpaare zu finden. Die Mehrheit der Stimmen innerhalb eines Teams entscheidet dynamisch darüber, welche Karten als Nächstes umgedreht werden.</description>
     </item>
     <item>
       <title>Features</title>
@@ -289,13 +289,6 @@
     </item>
     <item>
       <title>Tools</title>
-      <link>https://htw-imi-showtime.github.io/staging/ss26/master/m5-jugendfeuerwehr/tools/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://htw-imi-showtime.github.io/staging/ss26/master/m5-jugendfeuerwehr/tools/</guid>
-      <description>Backend-Entwicklung Node.js – Serverseitige JavaScript-Laufzeitumgebung Colyseus – Multiplayer-Framework für Node.js. Unterstützt u. A. bei Session-Handling, Matchmaking und State-Synchronisation über WebSockets. Frontend-Entwicklung Phaser.js – HTML5-Spiele-Framework für 2D-Rendering auf dem Main-Screen React.js - Leichtgewichtige JavaScript Library für reaktive Benutzeroberflächen shadcn/ui – Component-Library auf Basis von TailwindCSS Nipple.js – JavaScript-Bibliothek zur Erstellung von virtuellen Joysticks DevOps GitLab – Projektmanagement und Source-Code Verwaltung CI/CD &amp;amp; Docker Registry – Automatisiertes Überprüfen der Code-Qualität sowie Bauen und Veröffentlichen von Docker-Images in FKI-Docker-Registry Design &amp;amp; Asset-Erstellung Aseprite – Werkzeug für Pixel-Art-Design und -Animation.</description>
-    </item>
-    <item>
-      <title>Tools</title>
       <link>https://htw-imi-showtime.github.io/staging/ws25/bachelor/b1-sprachentwicklungsapp/tools/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://htw-imi-showtime.github.io/staging/ws25/bachelor/b1-sprachentwicklungsapp/tools/</guid>
@@ -309,6 +302,13 @@
       <description> Organization Gitlab for code collaboration and distribution Miro for brainstorming and graphics Figma for visualization prototyping Discord for internal project discussions Zoom for weekly updates with stakeholders Plugin Moodle development environment:&#xA;PHP 8 Apache 2 PostgreSQL 15 Debian 12 Plugin development:&#xA;PHP 8 Mustache CSS JavaScript Testing Microsoft Playwright for End-to-End-Tests Docker for Gitlab CI Nodejs for local execution </description>
     </item>
     <item>
+      <title>Testing</title>
+      <link>https://htw-imi-showtime.github.io/staging/ss26/master/m5-jugendfeuerwehr/testing/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://htw-imi-showtime.github.io/staging/ss26/master/m5-jugendfeuerwehr/testing/</guid>
+      <description>Nutzertests Zur Validierung unserer Spielidee haben wir mehrere Nutzertests durchgeführt. Ziel Für die Nutzertests sollten drei zentrale Fragen beantwortet werden:&#xA;Wie funktioniert die Spielidee von Wassermarsch? Wie funktioniert die Steuerung? Bleibt die Verbindung bei vielen Spielenden stabil? Das Vorgehen Zur Evaluierung haben wir Teile des standardisierten Game Experience Questionnaire (GEQ) verwendet und auf eine 5-stufige Likert-Skala (1 = gar nicht bis 5 = extrem) skaliert.&#xA;Dabei haben wir uns auf die folgenden drei Kategorien fokussiert:</description>
+    </item>
+    <item>
       <title>Future</title>
       <link>https://htw-imi-showtime.github.io/staging/ss25/master/m4-moodle-plugin/future/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -316,11 +316,18 @@
       <description>Starting Point The project was designed to be used in the upcoming semester by our supervisor Prof. Dr. Lucy Weggler. The creation of this plugin was based on her lacking a reliable difficulty label for her large number of math test questions. To generate difficulty labels before this project, she developed a pipeline that extracts key concepts from math questions using a language model, based on the assumption that more concepts indicate higher difficulty.</description>
     </item>
     <item>
+      <title>Tech-Stack</title>
+      <link>https://htw-imi-showtime.github.io/staging/ss26/master/m5-jugendfeuerwehr/techstack/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://htw-imi-showtime.github.io/staging/ss26/master/m5-jugendfeuerwehr/techstack/</guid>
+      <description>Tech-Stack Wir haben den Stack nach drei Kriterien ausgewählt: Wie schnell ist er erlernbar? Wie verbreitet ist er? Und wie viel Erfahrung war im Team bereits vorhanden? Backend-Entwicklung Node.js: Serverseitige JavaScript-Laufzeitumgebung Colyseus: Multiplayer-Framework für Node.js. Unterstützt u. a. bei Session-Handling, Matchmaking und State-Synchronisation über WebSockets. Frontend-Entwicklung Phaser.js: HTML5-Spiele-Framework für 2D-Rendering auf dem Main-Screen React.js: Leichtgewichtige JavaScript Library für reaktive Benutzeroberflächen shadcn/ui: Component-Library auf Basis von TailwindCSS Nipple.js: JavaScript-Bibliothek zur Erstellung von virtuellen Joysticks DevOps GitLab: Projektmanagement und Source-Code-Verwaltung CI/CD &amp;amp; Docker Registry: Automatisiertes Überprüfen der Code-Qualität sowie Bauen und Veröffentlichen von Docker-Images in der FKI-Docker-Registry Design &amp;amp; Asset-Erstellung Aseprite: Werkzeug für Pixel-Art-Design und -Animation.</description>
+    </item>
+    <item>
       <title>Team</title>
       <link>https://htw-imi-showtime.github.io/staging/ss26/master/m5-jugendfeuerwehr/team/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://htw-imi-showtime.github.io/staging/ss26/master/m5-jugendfeuerwehr/team/</guid>
-      <description> Team ResQ Das Team hinter dem ResQ-Framework besteht aus sechs IMI-Master-Studenten. Luca Hobiger Lukas Kaik Felix Schindler Yan-Lennart Schwanbeck Christian Wolter Lucas Zaworski </description>
+      <description>Das Team hinter ResQ Luca Hobiger Lukas Kaik Felix Schindler Yan-Lennart Schwanbeck Christian Wolter Lucas Zaworski </description>
     </item>
     <item>
       <title>Contact</title>
@@ -383,7 +390,7 @@
       <link>https://htw-imi-showtime.github.io/staging/hugo/history/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://htw-imi-showtime.github.io/staging/hugo/history/</guid>
-      <description>For now, this is a gitinfo tryout:&#xA;(see https://gohugo.io/methods/page/gitinfo/)&#xA;GitInfo: Gitinfo: AbbreviatedHash: 493fc44 AuthorDate: 2026-07-27 AuthorEmail: 86517964&amp;#43;mythiha-pham@users.noreply.github.com AuthorName: My Pham CommitDate: 2026-07-27 Hash: 493fc4430f983a93cf1afa15cb19aa4288138ec6 Subject: M1 Update demo link and project features (#523) </description>
+      <description>For now, this is a gitinfo tryout:&#xA;(see https://gohugo.io/methods/page/gitinfo/)&#xA;GitInfo: Gitinfo: AbbreviatedHash: 456f5a9 AuthorDate: 2026-07-27 AuthorEmail: 48556854&amp;#43;chrisWolter@users.noreply.github.com AuthorName: Christian Wolter CommitDate: 2026-07-27 Hash: 456f5a9ac74cbe84a7bc015eae08325579b629a6 Subject: M5 - Update content (#524) </description>
     </item>
   </channel>
 </rss>
