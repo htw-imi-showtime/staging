@@ -22,11 +22,11 @@
       <description> Team Unser komplettes Team trifft sich zwei mal wöchentlich um zu besprechen, was für alle von Bedeutung ist. Wer gerade an ähnlichen Sachen arbeitet, stimmt sich zusätzlich ab. Darüber hinaus sprechen wir Verzögerungen, Probleme und Meinungsverschiedenheiten an, wenn sie entstehen. Wir halten in GitLab Issues fest, woran wir arbeiten und schauen einander in Code Reviews über die Schulter.&#xA;Alejandro Martinez Hernandez Alexander Jäger Anton Lehmann Harvey Benn Konstantin Schiwarov Lennart Weissenstein Tobias Bayer </description>
     </item>
     <item>
-      <title>New Features</title>
-      <link>https://htw-imi-showtime.github.io/staging/ss26/master/m1-gradient-escape-2/newfeatures/</link>
+      <title>Features</title>
+      <link>https://htw-imi-showtime.github.io/staging/ss26/master/m1-gradient-escape-2/features/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://htw-imi-showtime.github.io/staging/ss26/master/m1-gradient-escape-2/newfeatures/</guid>
-      <description>What changed User-centered UI&#xA;Redesigned based on feedback from the professor and public testers, making core information like the gradient map easier to read at a glance. Adaptive feedback system&#xA;Tracks player behavior and responds with targeted, context-sensitive feedback instead of generic hints. Five new levels&#xA;The game introduces a new twist on the core mechanic rather than simply increasing difficulty, such as treasure-hunt mechanic, or multi-phase level structure. Varied map environments</description>
+      <guid>https://htw-imi-showtime.github.io/staging/ss26/master/m1-gradient-escape-2/features/</guid>
+      <description>What&amp;#39;s improved User-centered UI&#xA;Redesigned based on feedback from the professor and public testers, making core information like the gradient map easier to read at a glance.&#xA;Learning-goal driven level progression&#xA;Level progression was restructured around clear learning goals rather than simple difficulty scaling, refined through insights gathered across both testing rounds. In the original game, players could reach the goal by simply moving toward the green marker, without needing to engage with the underlying concept.</description>
     </item>
     <item>
       <title>Outcome</title>
@@ -383,7 +383,7 @@
       <link>https://htw-imi-showtime.github.io/staging/hugo/history/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://htw-imi-showtime.github.io/staging/hugo/history/</guid>
-      <description>For now, this is a gitinfo tryout:&#xA;(see https://gohugo.io/methods/page/gitinfo/)&#xA;GitInfo: Gitinfo: AbbreviatedHash: e178609 AuthorDate: 2026-07-27 AuthorEmail: 104521933&amp;#43;hoppee02@users.noreply.github.com AuthorName: ely CommitDate: 2026-07-27 Hash: e178609f64bb75874df81500420adc93c26f584e Subject: M2 - Added pictures, videos, text edits (#522) </description>
+      <description>For now, this is a gitinfo tryout:&#xA;(see https://gohugo.io/methods/page/gitinfo/)&#xA;GitInfo: Gitinfo: AbbreviatedHash: 493fc44 AuthorDate: 2026-07-27 AuthorEmail: 86517964&amp;#43;mythiha-pham@users.noreply.github.com AuthorName: My Pham CommitDate: 2026-07-27 Hash: 493fc4430f983a93cf1afa15cb19aa4288138ec6 Subject: M1 Update demo link and project features (#523) </description>
     </item>
   </channel>
 </rss>

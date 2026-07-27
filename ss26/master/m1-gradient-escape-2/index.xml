@@ -8,11 +8,11 @@
     <language>de-de</language>
     <atom:link href="https://htw-imi-showtime.github.io/staging/ss26/master/m1-gradient-escape-2/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>New Features</title>
-      <link>https://htw-imi-showtime.github.io/staging/ss26/master/m1-gradient-escape-2/newfeatures/</link>
+      <title>Features</title>
+      <link>https://htw-imi-showtime.github.io/staging/ss26/master/m1-gradient-escape-2/features/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://htw-imi-showtime.github.io/staging/ss26/master/m1-gradient-escape-2/newfeatures/</guid>
-      <description>What changed User-centered UI&#xA;Redesigned based on feedback from the professor and public testers, making core information like the gradient map easier to read at a glance. Adaptive feedback system&#xA;Tracks player behavior and responds with targeted, context-sensitive feedback instead of generic hints. Five new levels&#xA;The game introduces a new twist on the core mechanic rather than simply increasing difficulty, such as treasure-hunt mechanic, or multi-phase level structure. Varied map environments</description>
+      <guid>https://htw-imi-showtime.github.io/staging/ss26/master/m1-gradient-escape-2/features/</guid>
+      <description>What&amp;#39;s improved User-centered UI&#xA;Redesigned based on feedback from the professor and public testers, making core information like the gradient map easier to read at a glance.&#xA;Learning-goal driven level progression&#xA;Level progression was restructured around clear learning goals rather than simple difficulty scaling, refined through insights gathered across both testing rounds. In the original game, players could reach the goal by simply moving toward the green marker, without needing to engage with the underlying concept.</description>
     </item>
     <item>
       <title>Process</title>
