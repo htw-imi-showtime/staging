@@ -589,7 +589,7 @@ B5
             </a>
             
             
-            <a class="project-link" href="https://b5.f4.htw-berlin.de/login">
+            <a class="project-link" href="https://b5.f4.htw-berlin.de">
                 <img src = "https://htw-imi-showtime.github.io/staging/img/website.svg" alt="Website Link Icon">
                 Website
             </a>
@@ -624,18 +624,39 @@ B5
     </h3>
     <div class="spacer"></div>
     <div class="content">
-        <p>Um das komplexe Zusammenspiel der verschiedenen Akteure abzubilden, haben wir uns für eine moderne und übersichtliche Architektur entschieden. Das Frontend wurde als Single-Page-Application mit <strong>Vue.js</strong> entwickelt, während im Backend <strong>PocketBase</strong> zum Einsatz kommt.</p>
-<p>Besonderen Wert haben wir auf eine saubere Infrastruktur und Automatisierung gelegt: Ein eigens entwickeltes Build-Script baut bei jedem Start die komplette Datenbankstruktur samt Relationen und essenziellen Systemnutzern (wie z. B. der Sachbearbeitung) automatisch auf. Um reibungslose und fehlerfreie Updates zu garantieren, haben wir das gesamte Projekt mit <strong>Docker</strong> containerisiert und eine automatisierte <strong>CI/CD-Pipeline</strong> über GitLab eingerichtet, die direkte Deployments auf die Hochschul-VM ermöglicht.</p>
-<p>Während der Entwicklung haben wir die echten administrativen Prozesse nicht nur digitalisiert, sondern kontinuierlich hinterfragt und optimiert.</p>
-<h2 id="das-ergebnis">Das Ergebnis</h2>
-<p>Entstanden ist der Thesis Manager: Eine responsive <strong>Single-Page-Webanwendung (SPA)</strong>, die alle Beteiligten durch einen integrierten Workflow vereint und stets einen klaren Status der Arbeit bietet.</p>
-<p>Unsere Kernfunktionen auf einen Blick:</p>
+        <p>Um das komplexe Zusammenspiel der verschiedenen Akteure abzubilden, haben wir uns für eine moderne und übersichtliche Architektur entschieden.</p>
+<h2 id="verwendeter-tech-stack">Verwendeter Tech-Stack</h2>
+<p>
+  <img src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D" alt="Vue.js">
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/PocketBase-B0F2B4?style=for-the-badge&logo=pocketbase&logoColor=black" alt="PocketBase">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/GitLab_CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab CI">
+</p>
 <ul>
-<li><strong>Single Sign-On (SSO) &amp; Smartes Routing:</strong> Nutzer loggen sich bequem über ihren HTW-Account ein. Eine intelligente Logik im Hintergrund erkennt die Rolle (Studierende, Prüfende, PA, Verwaltung) und leitet direkt auf das passgenaue Dashboard weiter.</li>
-<li><strong>Zielgruppenspezifische Dashboards:</strong> Anstelle endloser Tabellen nutzen wir übersichtliche Card-Layouts. Studierende sehen den Live-Status ihres Antrags, Prüfende verwalten Betreuungsanfragen, der Prüfungsausschuss filtert offene Anträge und die Verwaltung hat Zugriff auf ein strukturiertes Archiv.</li>
-<li><strong>Automatisierte Kommunikation:</strong> Ändert sich der Status eines Antrags (z. B. auf &ldquo;zugelassen_verwaltung&rdquo;), benachrichtigt das System die zuständigen Akteure automatisch per E-Mail.</li>
-<li><strong>Integrierte PDF-Generierung:</strong> Ausgefüllte Formulare und Kolloquiumsprotokolle werden dynamisch aus den Datensätzen als fertige PDFs generiert und stehen den berechtigten Rollen jederzeit zum Download zur Verfügung.</li>
+<li><strong>Frontend:</strong> Vue 3, Vue Router, Tailwind CSS, Vite, SheetJS (für den Excel-Datenexport) und jsPDF (für die dynamische PDF-Erstellung).</li>
+<li><strong>Backend:</strong> PocketBase mit OIDC / OAuth2 zur sicheren Authentifizierung über den HTW-Account.</li>
+<li><strong>Infrastruktur &amp; Deployment:</strong> Das Projekt ist vollständig mit Docker containerisiert. Über eine automatisierte GitLab CI/CD-Pipeline wird bei jedem Push direkt auf eine virtuelle Maschine (VM) der HTW Berlin deployed.</li>
 </ul>
+<p>Während der Entwicklung haben wir die administrativen Prozesse nicht nur digitalisiert, sondern kontinuierlich hinterfragt und optimiert.</p>
+<h2 id="das-ergebnis">Das Ergebnis</h2>
+<p>Entstanden ist der Thesis Manager: Eine responsive Single-Page-Anwendung, die alle Rollen durch einen integrierten Workflow führt und stets einen klaren Überblick über den Status der Arbeiten bietet.</p>
+<p>Unsere Kernfunktionen im Überblick:</p>
+<ul>
+<li><strong>Single Sign-On (SSO) &amp; Smartes Routing:</strong> Bequemer Login über den HTW-Account. Eine intelligente Logik im Hintergrund erkennt automatisch die Rolle (Studierende, Prüfende, Prüfungsausschuss, Verwaltung) und leitet direkt zum passgenauen Dashboard weiter.</li>
+<li><strong>Zielgruppenspezifische Dashboards:</strong> Übersichtliche Card-Layouts ersetzen endlose Tabellen. Studierende sehen den Live-Status ihrer Anträge, Prüfende verwalten Betreuungsanfragen, der Prüfungsausschuss filtert offene Anträge und die Verwaltung hat Zugriff auf ein strukturiertes Archiv.</li>
+<li><strong>Automatisierte Kommunikation:</strong> Das System benachrichtigt zuständige Personen bei Statusänderungen oder neuen Anfragen automatisch per E-Mail.</li>
+<li><strong>Integrierte PDF- &amp; Excel-Funktionen:</strong> Ausgefüllte Formulare und Kolloquiumsprotokolle werden dynamisch als PDFs generiert. Zudem können Antragsdaten von der Verwaltung unkompliziert als Excel-Datei exportiert werden.</li>
+</ul>
+<h2 id="einblicke-in-die-anwendung">Einblicke in die Anwendung</h2>
+<figure>
+    <img src="/staging/ss26/bachelor/b5-digitalisierung-abschlussarbeitsmanagement/login-screen.png" alt="Login Screen">
+<figcaption>Sicherer Einstieg via HTW-Login oder E-Mail</figcaption>
+</figure>
+<figure>
+    <img src="/staging/ss26/bachelor/b5-digitalisierung-abschlussarbeitsmanagement/sachbearbeiter-view.png" alt="Sachbearbeiter Dashboard">
+<figcaption>Übersicht aller Anträge mit Excel-Export und Filterfunktionen</figcaption>
+</figure>
 
     </div>
 </section>
@@ -649,8 +670,40 @@ B5
     <div class="spacer"></div>
     <div class="content">
         <p><strong>Our wonderful Team of 5</strong></p>
-<p>(Bilder incoming&hellip;)</p>
+<section class="gallery">
+    <figure class="team-member">
+    <img src="/staging/ss26/bachelor/b5-digitalisierung-abschlussarbeitsmanagement/valentin.jpg" alt="Portrait of Valentin">
+    <figcaption>Valentin</figcaption>
+</figure>
+<figure class="team-member">
+    <img src="/staging/ss26/bachelor/b5-digitalisierung-abschlussarbeitsmanagement/lloyd.jpg" alt="Portrait of Lloyd">
+    <figcaption>Lloyd</figcaption>
+</figure>
+<figure class="team-member">
+    <img src="/staging/ss26/bachelor/b5-digitalisierung-abschlussarbeitsmanagement/maliha.jpg" alt="Portrait of Maliha">
+    <figcaption>Maliha</figcaption>
+</figure>
+<figure class="team-member">
+    <img src="/staging/ss26/bachelor/b5-digitalisierung-abschlussarbeitsmanagement/mohammed.jpg" alt="Portrait of Mohammed">
+    <figcaption>Mohammed</figcaption>
+</figure>
+<figure class="team-member">
+    <img src="/staging/ss26/bachelor/b5-digitalisierung-abschlussarbeitsmanagement/orkun.jpg" alt="Portrait of Orkun">
+    <figcaption>Orkun</figcaption>
+</figure>
+</section>
+    </div>
+</section>
 
+<section>
+    <h3>
+        
+            Danksagung
+        
+    </h3>
+    <div class="spacer"></div>
+    <div class="content">
+        Danke an Professor Zhang für die tolle Betreuung, die wöchentlichen Meetings, das strikte aber gute Feedback durch die wir wirklich gut in den Arbeitsflow gekommen sind, und an die schönen Momente und Gespräche mit dem Team!
     </div>
 </section>
 
