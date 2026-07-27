@@ -12,21 +12,21 @@
       <link>https://htw-imi-showtime.github.io/staging/ss26/master/m2-agenticai-in-virtual-worlds/features/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://htw-imi-showtime.github.io/staging/ss26/master/m2-agenticai-in-virtual-worlds/features/</guid>
-      <description>Game Concept The cooking simulation is set in a sustainable kitchen where players work with ingredients like algae, insects, and greenhouse grown crops. A cooking assistant supports players throughout the game. The setting describes a future shaped by resource scarcity, where sustainable food production has become essential. Players can prepare dishes like Oi Naengguk (chilled cucumber and seaweed soup), Miyeok Muchim (seasoned seaweed salad), and Gamjajeon (potato pancakes made with algae-based ingredients).</description>
+      <description>Embodied AI &amp;amp; 3D Environment Gamified Collaboration &amp;amp; Delegation&#xA;The prototype offers an interactive alternative to traditional educational apps by placing users in a 3D kitchen. Users can either engage in hands-on cooking by following dynamic recipes or delegate complex tasks to the AI virtual chef, creating a cooperative learning environment.&#xA;3D Spatial Awareness&#xA;The AI assistant is not just a disembodied voice - it is a spatially aware entity within the Unity environment.</description>
     </item>
     <item>
       <title>Process</title>
       <link>https://htw-imi-showtime.github.io/staging/ss26/master/m2-agenticai-in-virtual-worlds/process/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://htw-imi-showtime.github.io/staging/ss26/master/m2-agenticai-in-virtual-worlds/process/</guid>
-      <description>Research In the beginning the focus was on understanding what agentic AI frameworks and architectures were available. The team also researched who the game should be built for, comparing professional cooks with hobby cooks, and settled on hobby cooks since they&amp;rsquo;d get the most out of simple guided recipe steps. In addition, we compared different LLMs and voice models. Cloud STT/TTS services are usually paid and add latency, so the team looked into alternatives that run locally for free.</description>
+      <description>Research The project began by exploring the technical feasibility of embedding Agentic AI into a virtual space to communicate food4future’s sustainability research. We analyzed state-of-the-art models like SIMA 2 and prioritized fast, local Speech-to-Text (STT) and Text-to-Speech (TTS) alternatives over cloud services to eliminate latency and API costs.&#xA;Concurrently, we conducted UX research using personas and empathy maps to define our audience. We identified hobby cooks as our ideal users, as they benefit most from the AI&amp;rsquo;s step-by-step guidance.</description>
     </item>
     <item>
       <title>Tools</title>
       <link>https://htw-imi-showtime.github.io/staging/ss26/master/m2-agenticai-in-virtual-worlds/tools/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://htw-imi-showtime.github.io/staging/ss26/master/m2-agenticai-in-virtual-worlds/tools/</guid>
-      <description>Concept, Design &amp;amp; Version Control Miro&#xA;Used during the early project phase for collaborative brainstorming, user flow design, concept development, and documenting ideas and design decisions.&#xA;Mermaid&#xA;Used to create diagrams such as flowcharts, sequence diagrams, and system architecture directly from text-based syntax, making documentation easy to maintain.&#xA;Hugging Face&#xA;Used to access and integrate pre-trained machine learning models, datasets, and AI tools for natural language processing and other machine learning tasks.</description>
+      <description>Concept, Design &amp;amp; Version Control Miro&#xA;Used for early brainstorming and concept development. Its infinite canvas was ideal for mapping out complex conversational user flows and documenting design decisions simultaneously.&#xA;Mermaid&#xA;Used to create system architectures and flowcharts directly from text-based syntax. This ensured our technical documentation was version-controllable and easily maintainable as the AI evolved.&#xA;GitLab&#xA;Our primary platform for version control, code reviews, and issue tracking. It allowed the team to efficiently manage the separate workflows of the Unity frontend and Python backend.</description>
     </item>
   </channel>
 </rss>

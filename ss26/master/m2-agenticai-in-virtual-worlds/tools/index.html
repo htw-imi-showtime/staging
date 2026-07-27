@@ -514,7 +514,7 @@ M2
             <h1>
                 <span class="type">M2 Master</span>
                 Agentic AI in virtual worlds
-             <span class="subtitle master">An AI-powered cooking game for sustainable food education</span>
+             <span class="subtitle master">An Interactive AI Experience for Sustainable Nutrition &#34;A Better Bite&#34;</span>
              <span class="underscore-spacer"></span>
             </h1>
             <section style="text-align: right;">
@@ -600,7 +600,7 @@ M2
 
 
 <figure>
-    <img src="/staging/ss26/master/m2-agenticai-in-virtual-worlds/project_images/techstack.png" alt="Tech Stack">
+    <img src="/staging/ss26/master/m2-agenticai-in-virtual-worlds/project_images/techstack.jpg" alt="Tech stack overview by category">
 
 </figure>
 
@@ -613,13 +613,13 @@ M2
     <div class="spacer"></div>
     <div class="content">
         <p><strong><a href="https://miro.com/">Miro</a></strong><br>
-Used during the early project phase for collaborative brainstorming, user flow design, concept development, and documenting ideas and design decisions.</p>
+Used for early brainstorming and concept development. Its infinite canvas was ideal for mapping out complex conversational user flows and documenting design decisions simultaneously.</p>
 <p><strong><a href="https://mermaid.js.org/">Mermaid</a></strong><br>
-Used to create diagrams such as flowcharts, sequence diagrams, and system architecture directly from text-based syntax, making documentation easy to maintain.</p>
-<p><strong><a href="https://huggingface.co/">Hugging Face</a></strong><br>
-Used to access and integrate pre-trained machine learning models, datasets, and AI tools for natural language processing and other machine learning tasks.</p>
+Used to create system architectures and flowcharts directly from text-based syntax. This ensured our technical documentation was version-controllable and easily maintainable as the AI evolved.</p>
 <p><strong><a href="https://about.gitlab.com/">GitLab</a></strong><br>
-Used for version control, collaboration, code reviews, issue tracking, and project management with separate frontend and backend repositories.</p>
+Our primary platform for version control, code reviews, and issue tracking. It allowed the team to efficiently manage the separate workflows of the Unity frontend and Python backend.</p>
+<p><strong><a href="https://discord.com/">Discord</a></strong><br>
+Our primary communication platform. It provided structured channels and video calls to ensure seamless daily collaboration and resource sharing between frontend and backend developers.</p>
 
     </div>
 </section>
@@ -632,10 +632,10 @@ Used for version control, collaboration, code reviews, issue tracking, and proje
     </h3>
     <div class="spacer"></div>
     <div class="content">
-        <p><strong><a href="https://unity.com/">Unity</a></strong><br>
-The game engine used to develop the frontend, including gameplay mechanics, user interface, NPC interactions, and communication with the backend services.</p>
+        <p><strong><a href="https://unity.com/">Unity 6</a></strong><br>
+Selected for its advanced rendering pipelines and performance optimizations, enabling a high-quality 3D kitchen environment that remains smooth while handling background AI processes.</p>
 <p><strong><a href="https://learn.microsoft.com/dotnet/csharp/">C#</a></strong><br>
-The primary programming language used for frontend development in Unity, implementing game logic, UI behavior and backend communication.</p>
+The mandatory Unity scripting language. We heavily utilized its asynchronous features (async/await) to orchestrate non-blocking REST API calls, ensuring UI fluidity during real-time LLM communication.</p>
 
     </div>
 </section>
@@ -649,11 +649,11 @@ The primary programming language used for frontend development in Unity, impleme
     <div class="spacer"></div>
     <div class="content">
         <p><strong><a href="https://fastapi.tiangolo.com/">FastAPI</a></strong><br>
-Python web framework used to implement the REST API that connects Unity with the AI services, speech processing, and the recipe database.</p>
+A high-performance Python web framework used to build the REST API connecting Unity to the AI services, chosen for its native asynchronous support.</p>
 <p><strong><a href="https://uvicorn.dev/">Uvicorn</a></strong><br>
-ASGI web server used to run the FastAPI application, providing high-performance asynchronous request handling during development and deployment.</p>
+A lightning-fast ASGI web server used to run FastAPI, ensuring the high-performance request handling required for real-time game interactions.</p>
 <p><strong><a href="https://www.python.org/">Python</a></strong><br>
-Primary programming language used for implementing the backend logic including data handling.</p>
+The industry-standard language for AI, providing the extensive ecosystem necessary to seamlessly integrate our LLMs, LangChain, and audio processing libraries.</p>
 
     </div>
 </section>
@@ -667,15 +667,17 @@ Primary programming language used for implementing the backend logic including d
     <div class="spacer"></div>
     <div class="content">
         <p><strong><a href="https://www.trychroma.com/">ChromaDB</a></strong><br>
-Vector database used for Retrieval-Augmented Generation (RAG). It stores recipe, ingredient, and cooking step embeddings, allowing the language model to retrieve knowledge instead of generating information.</p>
+An open-source vector database powering our RAG pipeline. It stores embeddings for recipes, kitchen details, and F4F research, allowing the LLM to retrieve verified context and minimize hallucinations.</p>
 <p><strong><a href="https://console.groq.com/">Groq Cloud</a></strong><br>
-Provides access to the <strong>Llama 3.1 8B Instant</strong> language model used for NPC conversations. Chosen for its low inference latency, enabling responsive real-time dialogue.</p>
+Provides specialized hardware acceleration for AI inference. We used it to access Llama 3.1 8B Instant, minimizing latency for responsive, real-time voice dialogue.</p>
 <p><strong><a href="https://www.langchain.com/">LangChain</a></strong><br>
-Framework used to orchestrate prompts, manage conversation flows, integrate retrieval, and maintain session-based memory for the cooking assistant.</p>
+A framework used to orchestrate prompts, integrate our retrieval database, and manage session memory so the AI remembers project context and recipe steps.</p>
 <p><strong><a href="https://github.com/SYSTRAN/faster-whisper">Faster-Whisper</a></strong><br>
-Speech-to-text framework based on Whisper. It enables local transcription of player voice input, allowing natural spoken conversations with NPCs.</p>
+An optimized reimplementation of OpenAI&rsquo;s Whisper, enabling fast, accurate, local transcription of player voice input for hands-free conversations.</p>
 <p><strong><a href="https://github.com/rhasspy/piper">Piper</a></strong><br>
-Text-to-speech model used to generate NPC voices locally. Different predefined voices are assigned to characters to create distinct personalities while avoiding latency and API costs.</p>
+A fast, local text-to-speech engine. By utilizing its diverse predefined voices, we enabled dynamic character randomization in Unity while avoiding cloud API latency and costs.</p>
+<p><strong><a href="https://huggingface.co/">Hugging Face</a></strong><br>
+A central hub for machine learning used to source and deploy the specialized pre-trained models required for our audio processing pipeline.</p>
 
     </div>
 </section>
