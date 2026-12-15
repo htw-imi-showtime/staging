@@ -8,39 +8,11 @@
     <language>de-de</language>
     <atom:link href="https://htw-imi-showtime.github.io/staging/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Detailed Process</title>
-      <link>https://htw-imi-showtime.github.io/staging/ss25/bachelor/b5-nexum/process/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://htw-imi-showtime.github.io/staging/ss25/bachelor/b5-nexum/process/</guid>
-      <description>Initial Planning &amp;amp; Feature Scope We started the project with a collaborative brainstorming session to decide what types of audience interaction we wanted to support — including live Q&amp;amp;A, multiple types of polls, wordClouds, and anonymous participation. From there, we drafted basic user stories to shape the initial functionality and guide our development process. This gave us a shared understanding of our goals and helped prioritize what to build first.</description>
-    </item>
-    <item>
-      <title>Team</title>
-      <link>https://htw-imi-showtime.github.io/staging/ss25/bachelor/b4-urban-bio-space-simulator/team/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://htw-imi-showtime.github.io/staging/ss25/bachelor/b4-urban-bio-space-simulator/team/</guid>
-      <description> Team Unser komplettes Team trifft sich zwei mal wöchentlich um zu besprechen, was für alle von Bedeutung ist. Wer gerade an ähnlichen Sachen arbeitet, stimmt sich zusätzlich ab. Darüber hinaus sprechen wir Verzögerungen, Probleme und Meinungsverschiedenheiten an, wenn sie entstehen. Wir halten in GitLab Issues fest, woran wir arbeiten und schauen einander in Code Reviews über die Schulter.&#xA;Alejandro Martinez Hernandez Alexander Jäger Anton Lehmann Harvey Benn Konstantin Schiwarov Lennart Weissenstein Tobias Bayer </description>
-    </item>
-    <item>
       <title>Features</title>
       <link>https://htw-imi-showtime.github.io/staging/ss26/master/m1-gradient-escape-2/features/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://htw-imi-showtime.github.io/staging/ss26/master/m1-gradient-escape-2/features/</guid>
       <description>What&amp;#39;s improved User-centered UI&#xA;Redesigned based on feedback from the professor and public testers, making core information like the gradient map easier to read at a glance.&#xA;Learning-goal driven level progression&#xA;Level progression was restructured around clear learning goals rather than simple difficulty scaling, refined through insights gathered across both testing rounds. In the original game, players could reach the goal by simply moving toward the green marker, without needing to engage with the underlying concept.</description>
-    </item>
-    <item>
-      <title>Outcome</title>
-      <link>https://htw-imi-showtime.github.io/staging/ss25/bachelor/b5-nexum/outcome/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://htw-imi-showtime.github.io/staging/ss25/bachelor/b5-nexum/outcome/</guid>
-      <description>Our WebApp Nexum is an interactive web app designed to enhance audience engagement during live sessions. It supports a variety of input formats and provides hosts with tools to collect, visualize, and analyze responses in real-time. Features Open Text polls – Let participants submit free-form answers for open discussions or brainstorming. Word Cloud polls – Visualize audience input in a dynamic word cloud. Multiple Choice polls – Create quick, structured polls with pre-defined answer options.</description>
-    </item>
-    <item>
-      <title>Tools</title>
-      <link>https://htw-imi-showtime.github.io/staging/ss25/bachelor/b4-urban-bio-space-simulator/tools/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://htw-imi-showtime.github.io/staging/ss25/bachelor/b4-urban-bio-space-simulator/tools/</guid>
-      <description> Tools Unser Spiel ist ein Unity Projekt, also verwenden wir C#. Die Modelle erstellen wir mit Maya, Shader und Materials weisen wir in Unity zu. Für unsere CI/CD Pipeline in GitLab verwenden wir Google Cloud Platform.&#xA;C# Canva GitLab Google Cloud Platform Maya Paint.net Terraform Unity </description>
     </item>
     <item>
       <title>Process</title>
@@ -113,20 +85,6 @@
       <description>Der Prozess Unsere Aufgabe war es, die Wartezeit am Messestand der Jugendfeuerwehr durch ein Public Game zu verkürzen. Im Laufe der Entwicklung und nach den ersten Praxistests wurde uns jedoch klar, dass darin noch viel mehr Potenzial steckt. Deshalb haben wir aus dem ursprünglichen Spielkonzept ein eigenständiges Framework gebaut, in das sich flexibel neue Minispiele einbinden lassen. flowchart TB %% Visuelle Themes &amp; Styles classDef startPhase fill:#1e293b,stroke:#ff4d4d,stroke-width:2px,color:#ffffff,rx:6px,ry:6px; classDef researchPhase fill:#1e293b,stroke:#ff7a00,stroke-width:2px,color:#ffffff,rx:6px,ry:6px; classDef conceptPhase fill:#1e293b,stroke:#ffc107,stroke-width:2px,color:#ffffff,rx:6px,ry:6px; classDef devPhase fill:#1e293b,stroke:#0066ff,stroke-width:2px,color:#ffffff,rx:6px,ry:6px; classDef testPhase fill:#1e293b,stroke:#00f2fe,stroke-width:2px,color:#ffffff,rx:6px,ry:6px; classDef milestonePhase fill:#1e293b,stroke:#00e676,stroke-width:2px,color:#ffffff,rx:6px,ry:6px; %% Subgraph Styling (Transparent) style PROCESS fill:none,stroke:#475569,stroke-width:0px,color:#3e2d4a,rx:8px; %% Nodes subgraph PROCESS [&#34;</description>
     </item>
     <item>
-      <title>Details</title>
-      <link>https://htw-imi-showtime.github.io/staging/ss25/master/m1-directors-cut-360/details/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://htw-imi-showtime.github.io/staging/ss25/master/m1-directors-cut-360/details/</guid>
-      <description>Development Process Our project followed an agile development approach. We utilized GitHub Projects to implement a Kanban board, which allowed us to organize our work into, manageable tickets. Each ticket represented a specific task or feature. The Board consisted of the stages &amp;ldquo;To Do&amp;rdquo;, &amp;ldquo;In Progress&amp;rdquo; to &amp;ldquo;Done,&amp;rdquo; providing us with a good overview of the projects progress. Additionally, we also made a &amp;ldquo;Nice To Have&amp;rdquo; stage for potential new features.</description>
-    </item>
-    <item>
-      <title>Features</title>
-      <link>https://htw-imi-showtime.github.io/staging/ss25/master/m5-fun-with-programming/features/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://htw-imi-showtime.github.io/staging/ss25/master/m5-fun-with-programming/features/</guid>
-      <description>General This e-learning unit is designed for English-speaking first-semester students enrolled in a media and computing program. It teaches the fundamentals of Java programming in a creative and engaging way. Instead of traditional, dry exercises, students are guided through a magical storyline where programming concepts are explained using potions, magical capes, wands, and other fantasy elements. To ensure long-term usability, all learning content is managed via a connected headless CMS, allowing professors and students to adapt and expand the platform beyond the semester.</description>
-    </item>
-    <item>
       <title>Future</title>
       <link>https://htw-imi-showtime.github.io/staging/ss26/master/m3-exergamesnacks/future/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -141,27 +99,6 @@
       <description>Future What will happen next? Due to the limited time during the project phase, many great ideas couldn&amp;rsquo;t be realized. Gradient Escape offers a lot of possibilities to continue the journey &amp;hellip;</description>
     </item>
     <item>
-      <title>Genesis et Civitas</title>
-      <link>https://htw-imi-showtime.github.io/staging/ss25/master/m2-genesis/genesis-et-civitas/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://htw-imi-showtime.github.io/staging/ss25/master/m2-genesis/genesis-et-civitas/</guid>
-      <description>Genesis et Civitas is a top down god game using a dynamically generated world map. Players first take part in the creation of the world, influencing the effects of natural laws, before guiding civilisations and establishing themselves as their god.&#xA;Two Groups for One Project A big idea for a big group&#xA;The game has two phases. In the first section, “Genesis” players take part in the procedural generation of a world map.</description>
-    </item>
-    <item>
-      <title>Genesis et Civitas</title>
-      <link>https://htw-imi-showtime.github.io/staging/ss25/master/m3-civitas/genesis-et-civitas/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://htw-imi-showtime.github.io/staging/ss25/master/m3-civitas/genesis-et-civitas/</guid>
-      <description>Genesis et Civitas is a top down god game using a dynamically generated world map. Players first take part in the creation of the world, influencing the effects of natural laws, before guiding civilisations and establishing themselves as their god.&#xA;Two Groups for One Project A big idea for a big group&#xA;The game has two phases. In the first section, “Genesis” players take part in the procedural generation of a world map.</description>
-    </item>
-    <item>
-      <title>Optional Subpage</title>
-      <link>https://htw-imi-showtime.github.io/staging/ss25/bachelor/b1-der-kleine-weg-des-programmierens/optional_subpage/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://htw-imi-showtime.github.io/staging/ss25/bachelor/b1-der-kleine-weg-des-programmierens/optional_subpage/</guid>
-      <description>Optional Subpage Subheader 1 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla facilisis neque id vulputate malesuada. Quisque dignissim finibus urna sed sagittis.&#xA;Subheader 2 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla facilisis neque id vulputate malesuada. Quisque dignissim finibus urna sed sagittis.&#xA;Subheader 3 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla facilisis neque id vulputate malesuada. Quisque dignissim finibus urna sed sagittis.</description>
-    </item>
-    <item>
       <title>Outlook</title>
       <link>https://htw-imi-showtime.github.io/staging/ws25/bachelor/b2-food4future-ar-campusguide/outlook/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -170,24 +107,10 @@
     </item>
     <item>
       <title>Process</title>
-      <link>https://htw-imi-showtime.github.io/staging/ss25/master/m5-fun-with-programming/process/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://htw-imi-showtime.github.io/staging/ss25/master/m5-fun-with-programming/process/</guid>
-      <description>Background &amp;amp; Starting Point This project builds on the insights we gained in the ‘Didactics of Media’ course with Prof. Weber-Wulff last semester. In that course, we explored different ways of conveying knowledge to learners. We also examined what learning actually means and how many different approaches there are to understanding a subject.&#xA;At the end of the semester, we worked in small groups to design e-learning unit concepts based on selected topics from the Bachelor&amp;rsquo;s course Informatics 1.</description>
-    </item>
-    <item>
-      <title>Process</title>
       <link>https://htw-imi-showtime.github.io/staging/ws25/bachelor/b1-sprachentwicklungsapp/development/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://htw-imi-showtime.github.io/staging/ws25/bachelor/b1-sprachentwicklungsapp/development/</guid>
       <description>Process PlapperDu began with enthusiastic brainstorming and a flood of concepts. Initially, we aimed to map out everything perfectly, translating every idea into comprehensive UI prototypes, requirements and database models. However, we quickly realized that this waterfall approach was too time-consuming and inefficient, as constant changes made our detailed planning obsolete.&#xA;We shifted toward Agile development, adopting a build first, refine later strategy. Instead of over-planning, we focused on implementing core features like user authentication and standardized language assessments.</description>
-    </item>
-    <item>
-      <title>Project Architecture</title>
-      <link>https://htw-imi-showtime.github.io/staging/ss25/master/m4-moodle-plugin/architecture/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://htw-imi-showtime.github.io/staging/ss25/master/m4-moodle-plugin/architecture/</guid>
-      <description>Overview Moodle System Architecture Plugins must follow Moodle’s technical and organisational guidelines to qualify for the official plugin directory. Moodle consists of its core with different subsystems and a substantial amount of plugins. These plugins need to be of a specific type. For our plugins these are quiz report and question behaviour. A clear type assignment is essential, because only plugins with an unambiguous type can be correctly installed or published.</description>
     </item>
     <item>
       <title>Tools</title>
@@ -202,20 +125,6 @@
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://htw-imi-showtime.github.io/staging/ws25/bachelor/b2-food4future-ar-campusguide/tools/</guid>
       <description>Tools For the development of our AR-based campus guide, we used a range of web and design tools. The application was built with React and TypeScript, using Vite as a fast development and build tool. WebXR enables augmented reality experiences directly in the browser, while Leaflet.js is used for the interactive map and GPS based navigation on campus. We used Blender for our 3D models. For designing our poster and presentation, we worked with Canva.</description>
-    </item>
-    <item>
-      <title>Tools</title>
-      <link>https://htw-imi-showtime.github.io/staging/ss25/master/m1-directors-cut-360/tools/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://htw-imi-showtime.github.io/staging/ss25/master/m1-directors-cut-360/tools/</guid>
-      <description>Languages Python Python version 3.9.11 and 3.8.20 was used für the scripting.&#xA;Python Packages PySide6 The package PySide version 6.9.1 was importen to use QT and cereate our graphical user interface.&#xA;PySide6 QT OpenCV The package OpenCV version 4.11.0 was used to manage the video controlls and processing.&#xA;OpenCV Python OpenCV Repositories FastSal We used FastSal as a predictor algorithm. There were edits needed on the codebase to guarantee compability.</description>
-    </item>
-    <item>
-      <title>Challenges</title>
-      <link>https://htw-imi-showtime.github.io/staging/ss25/master/m4-moodle-plugin/challenges/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://htw-imi-showtime.github.io/staging/ss25/master/m4-moodle-plugin/challenges/</guid>
-      <description>Moodle&amp;#39;s Documentation In the early stages of the project we found that Moodle’s official plugin documentation was incomplete and occasionally outdated. This issue complicated our analysis of the platform architecture and the placement of our own plugins. We therefore had to take a look at existing plugins and figure out the structure ourselves. Due to challenges encountered with the documentation, a non-standard plugin was found that delivered some of the intended features later in the project.</description>
     </item>
     <item>
       <title>Das Framework</title>
@@ -254,13 +163,6 @@
     </item>
     <item>
       <title>Tools</title>
-      <link>https://htw-imi-showtime.github.io/staging/ss25/master/m5-fun-with-programming/tools/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://htw-imi-showtime.github.io/staging/ss25/master/m5-fun-with-programming/tools/</guid>
-      <description>Concept &amp;amp; Design Miro was used for the initial brainstorming sessions, for finalizing the requirements and the concept. We used it as well for the first low-fidelity prototypes. It allowed the team to discuss and visualize ideas and record decisions. Figma was used to create the UI component library, style guide, and final design for the user interface of the application. Frontend Development Nuxt.js is a powerful Vue.js framework that simplifies the development of web applications by providing a nice-to-handle directory structure, server-side rendering, routing functionalities, and other built-in features.</description>
-    </item>
-    <item>
-      <title>Tools</title>
       <link>https://htw-imi-showtime.github.io/staging/ws25/master/m4-bundesecho/tools/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://htw-imi-showtime.github.io/staging/ws25/master/m4-bundesecho/tools/</guid>
@@ -272,13 +174,6 @@
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://htw-imi-showtime.github.io/staging/ss26/master/m5-jugendfeuerwehr/games/</guid>
       <description>Die Spiele Wassermarsch Brandbekämpfung auf Zeit: Die Spielerinnen und Spieler steuern ihre Figuren über das Spielfeld, füllen ihr Wasser an den Feuerwehrautos auf und löschen damit aufpoppende Brände. Jedes gelöschte Feuer bringt Punkte. Wer jedoch mit anderen zusammenstößt, verliert Wasser und kassiert Minuspunkte. Feuerwehr-Memory Zwei Teams treten gegeneinander an, um verdeckte Feuerwehr-Motive auf dem zentralen Spielfeld aufzudecken und passende Bildpaare zu finden. Die Mehrheit der Stimmen innerhalb eines Teams entscheidet dynamisch darüber, welche Karten als Nächstes umgedreht werden.</description>
-    </item>
-    <item>
-      <title>Features</title>
-      <link>https://htw-imi-showtime.github.io/staging/ss25/master/m4-moodle-plugin/features/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://htw-imi-showtime.github.io/staging/ss25/master/m4-moodle-plugin/features/</guid>
-      <description>General Teachers can choose to enable student reviews for their tests. Installing the plugins does not mean they will be used for every test. Teachers can turn the feature on and off for each test they create. If this feature is activated, students will be asked to rate the difficulty of questions. Once a question in a test has been rated by the student, it won’t be eligible for review anymore.</description>
     </item>
     <item>
       <title>Tools</title>
@@ -295,25 +190,11 @@
       <description>Tools Wenn man sich an die Entwicklung eines so großen Projekts macht, ist es schon mit nur einer IDE schwer, ein Team von zwei Leuten zu koordinieren, ganz zu schweigen von einem Team aus vieren. Deshalb haben wir eine breite Palette an Tools und Schnittstellen kombiniert, durch die unser Produkt überhaupt erst Realität werden konnte. Und zwar:&#xA;Miro Auf Empfehlung von Frau Albrecht und wegen seiner tollen Funktionen für gemeinsames Arbeiten haben wir uns entschieden, dort die Planung, das Sprint-Tracking und all unsere Notizen aus den Meetings mit Professor Wiederoder unterzubringen.</description>
     </item>
     <item>
-      <title>Tech Stack</title>
-      <link>https://htw-imi-showtime.github.io/staging/ss25/master/m4-moodle-plugin/techstack/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://htw-imi-showtime.github.io/staging/ss25/master/m4-moodle-plugin/techstack/</guid>
-      <description> Organization Gitlab for code collaboration and distribution Miro for brainstorming and graphics Figma for visualization prototyping Discord for internal project discussions Zoom for weekly updates with stakeholders Plugin Moodle development environment:&#xA;PHP 8 Apache 2 PostgreSQL 15 Debian 12 Plugin development:&#xA;PHP 8 Mustache CSS JavaScript Testing Microsoft Playwright for End-to-End-Tests Docker for Gitlab CI Nodejs for local execution </description>
-    </item>
-    <item>
       <title>Testing</title>
       <link>https://htw-imi-showtime.github.io/staging/ss26/master/m5-jugendfeuerwehr/testing/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://htw-imi-showtime.github.io/staging/ss26/master/m5-jugendfeuerwehr/testing/</guid>
       <description>Nutzertests Zur Validierung unserer Spielidee haben wir mehrere Nutzertests durchgeführt. Ziel Für die Nutzertests sollten drei zentrale Fragen beantwortet werden:&#xA;Wie funktioniert die Spielidee von Wassermarsch? Wie funktioniert die Steuerung? Bleibt die Verbindung bei vielen Spielenden stabil? Das Vorgehen Zur Evaluierung haben wir Teile des standardisierten Game Experience Questionnaire (GEQ) verwendet und auf eine 5-stufige Likert-Skala (1 = gar nicht bis 5 = extrem) skaliert.&#xA;Dabei haben wir uns auf die folgenden drei Kategorien fokussiert:</description>
-    </item>
-    <item>
-      <title>Future</title>
-      <link>https://htw-imi-showtime.github.io/staging/ss25/master/m4-moodle-plugin/future/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://htw-imi-showtime.github.io/staging/ss25/master/m4-moodle-plugin/future/</guid>
-      <description>Starting Point The project was designed to be used in the upcoming semester by our supervisor Prof. Dr. Lucy Weggler. The creation of this plugin was based on her lacking a reliable difficulty label for her large number of math test questions. To generate difficulty labels before this project, she developed a pipeline that extracts key concepts from math questions using a language model, based on the assumption that more concepts indicate higher difficulty.</description>
     </item>
     <item>
       <title>Tech-Stack</title>
@@ -390,7 +271,7 @@
       <link>https://htw-imi-showtime.github.io/staging/hugo/history/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://htw-imi-showtime.github.io/staging/hugo/history/</guid>
-      <description>For now, this is a gitinfo tryout:&#xA;(see https://gohugo.io/methods/page/gitinfo/)&#xA;GitInfo: Gitinfo: AbbreviatedHash: a0e6573 AuthorDate: 2026-07-27 AuthorEmail: charlotte.john@student.htw-berlin.de AuthorName: Charlotte John CommitDate: 2026-07-27 Hash: a0e6573685d0a004c8b1b179d64b89ec350c9348 Subject: fix schedule </description>
+      <description>For now, this is a gitinfo tryout:&#xA;(see https://gohugo.io/methods/page/gitinfo/)&#xA;GitInfo: Gitinfo: AbbreviatedHash: ebff17f AuthorDate: 2026-12-15 AuthorEmail: algazaeery@tu-berlin.de AuthorName: MalikAH-Algazaeery CommitDate: 2026-12-15 Hash: ebff17f044d0ddd6d3e3e8731acc30232fa15b52 Subject: move ss25 to projekt archive </description>
     </item>
   </channel>
 </rss>
