@@ -1,18 +1,22 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Bewegungsförderung on IMI Showtime</title>
-    <link>https://htw-imi-showtime.github.io/staging/tags/bewegungsf%C3%B6rderung/</link>
-    <description>Recent content in Bewegungsförderung on IMI Showtime</description>
-    <generator>Hugo</generator>
-    <language>de-de</language>
-    <atom:link href="https://htw-imi-showtime.github.io/staging/tags/bewegungsf%C3%B6rderung/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Körperliche Aktivität von Kindern:</title>
-      <link>https://htw-imi-showtime.github.io/staging/ss26/bachelor/b2-fitness-fuer-kids/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://htw-imi-showtime.github.io/staging/ss26/bachelor/b2-fitness-fuer-kids/</guid>
-      <description>Die Idee Bewegungsstunden bestehen nicht nur aus einer guten Übung. Übungsleitungen müssen passende Ideen finden, sie sinnvoll in Aufwärmen, Hauptteil und Abschluss gliedern und die Stunde anschließend kurz dokumentieren. Die Plattform bündelt diesen Ablauf in einer responsiven Webanwendung.&#xA;Leitungen können zusätzlich Nutzer:innen, Gruppen und eingereichte Inhalte verwalten. Bewertungen aus durchgeführten Stunden machen sichtbar, welche Übungen sich in der Praxis bewähren.&#xA;Von der Idee zur fertigen Stunde Der Stundenplaner ist der Kern der Anwendung: Eine ganze Woche wird übersichtlich geplant, einzelne Einheiten werden aus Übungen aufgebaut und nach der Durchführung direkt protokolliert.</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Bewegungsförderung on IMI Showtime</title>
+		<link>https://htw-imi-showtime.github.io/staging/tags/bewegungsf%C3%B6rderung/</link>
+		<description>Recent content in Bewegungsförderung on IMI Showtime</description>
+		<generator>Hugo</generator>
+		<language>de-de</language>
+		
+		
+		
+		
+			<atom:link href="https://htw-imi-showtime.github.io/staging/tags/bewegungsf%C3%B6rderung/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Körperliche Aktivität von Kindern:</title>
+				<link>https://htw-imi-showtime.github.io/staging/ss26/bachelor/b2-fitness-fuer-kids/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://htw-imi-showtime.github.io/staging/ss26/bachelor/b2-fitness-fuer-kids/</guid>
+				<description>&lt;section&gt;&#xA;    &lt;h3&gt;&#xA;        &#xA;            Die Idee&#xA;        &#xA;    &lt;/h3&gt;&#xA;    &lt;div class=&#34;spacer&#34;&gt;&lt;/div&gt;&#xA;    &lt;div class=&#34;content&#34;&gt;&#xA;        &lt;p&gt;Bewegungsstunden bestehen nicht nur aus einer guten Übung. Übungsleitungen müssen passende Ideen finden, sie sinnvoll in Aufwärmen, Hauptteil und Abschluss gliedern und die Stunde anschließend kurz dokumentieren. Die Plattform bündelt diesen Ablauf in einer responsiven Webanwendung.&lt;/p&gt;&#xA;&lt;p&gt;Leitungen können zusätzlich Nutzer:innen, Gruppen und eingereichte Inhalte verwalten. Bewertungen aus durchgeführten Stunden machen sichtbar, welche Übungen sich in der Praxis bewähren.&lt;/p&gt;&#xA;&#xA;    &lt;/div&gt;&#xA;&lt;/section&gt;&#xA;&#xA;&lt;section&gt;&#xA;    &lt;h3&gt;&#xA;        &#xA;            Von der Idee zur fertigen Stunde&#xA;        &#xA;    &lt;/h3&gt;&#xA;    &lt;div class=&#34;spacer&#34;&gt;&lt;/div&gt;&#xA;    &lt;div class=&#34;content&#34;&gt;&#xA;        &lt;p&gt;Der Stundenplaner ist der Kern der Anwendung: Eine ganze Woche wird übersichtlich geplant, einzelne Einheiten werden aus Übungen aufgebaut und nach der Durchführung direkt protokolliert.&lt;/p&gt;&#xA;&lt;figure&gt;&#xA;    &lt;img src=&#34;https://htw-imi-showtime.github.io/staging/ss26/bachelor/b2-fitness-fuer-kids/01_stundenplan.webp&#34; alt=&#34;Wochenansicht des Stundenplaners mit fünf geplanten Bewegungseinheiten&#34;&gt;&#xA;&lt;figcaption&gt;Die geplante Woche auf einen Blick&lt;/figcaption&gt;&#xA;&lt;/figure&gt;&#xA;&lt;figure&gt;&#xA;    &lt;img src=&#34;https://htw-imi-showtime.github.io/staging/ss26/bachelor/b2-fitness-fuer-kids/02_stunde_strukturieren.webp&#34; alt=&#34;Editor einer Bewegungseinheit mit Aufwärmen, Hauptteil und Abschluss&#34;&gt;&#xA;&lt;figcaption&gt;Eine Einheit in drei Phasen strukturieren&lt;/figcaption&gt;&#xA;&lt;/figure&gt;&#xA;&lt;figure&gt;&#xA;    &lt;img src=&#34;https://htw-imi-showtime.github.io/staging/ss26/bachelor/b2-fitness-fuer-kids/05_einheit_protokollieren.webp&#34; alt=&#34;Protokoll einer durchgeführten Einheit mit Gruppe, Kinderzahl und Notiz&#34;&gt;&#xA;&lt;figcaption&gt;Durchführung direkt nach der Einheit dokumentieren&lt;/figcaption&gt;&#xA;&lt;/figure&gt;&#xA;    &lt;/div&gt;&#xA;&lt;/section&gt;</description>
+			</item>
+	</channel>
 </rss>

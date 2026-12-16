@@ -1,32 +1,36 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>ExergameSnacks on IMI Showtime</title>
-    <link>https://htw-imi-showtime.github.io/staging/ss26/master/m3-exergamesnacks/</link>
-    <description>Recent content in ExergameSnacks on IMI Showtime</description>
-    <generator>Hugo</generator>
-    <language>de-de</language>
-    <atom:link href="https://htw-imi-showtime.github.io/staging/ss26/master/m3-exergamesnacks/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Process</title>
-      <link>https://htw-imi-showtime.github.io/staging/ss26/master/m3-exergamesnacks/process/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://htw-imi-showtime.github.io/staging/ss26/master/m3-exergamesnacks/process/</guid>
-      <description>Prozess und Ergebnis Prozessablauf Das Projekt begann mit einer Konzeptionsphase. In dieser Phase wurden unter anderem Personas, User Stories, User Flows, die Spielgeschichte (Game Story) sowie ein ERD-Modell zur Datenbankplanung erstellt. Diese Grundlagen dienten als Basis für die weitere Entwicklung der Anwendung. Anschließend setzte sich das Team zunächst mit den Technologien auseinander, die im Projekt verwendet werden sollten. Ziel war es, sich mit den eingesetzten Frameworks und Werkzeugen vertraut zu machen, bevor die eigentliche technische Umsetzung begann.</description>
-    </item>
-    <item>
-      <title>Features</title>
-      <link>https://htw-imi-showtime.github.io/staging/ss26/master/m3-exergamesnacks/features/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://htw-imi-showtime.github.io/staging/ss26/master/m3-exergamesnacks/features/</guid>
-      <description>Features Was enthält die App? Während des Spiels erkennt die Kamera verschiedene Übungen wie Squats, High Knees, Jumping Jacks oder Butt Kicks in Echtzeit. Jede Bewegung hilft dabei, die Mission zu erfüllen. In SnackFarm geht es darum, einen Bauernhof zu retten und möglichst viele Hühner zu retten.&#xA;Nach jeder Spielrunde werden die wichtigsten Ergebnisse im Spielverlauf gespeichert. Dort sehen die Spieler ihre Punkte, die Anzahl der geretteten Hühner, die ausgeführten Übungen und die durchschnittliche Zeit, um ein Huhn zu retten.</description>
-    </item>
-    <item>
-      <title>Future</title>
-      <link>https://htw-imi-showtime.github.io/staging/ss26/master/m3-exergamesnacks/future/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://htw-imi-showtime.github.io/staging/ss26/master/m3-exergamesnacks/future/</guid>
-      <description>Ausblick Wie geht es weiter? Aufgrund der begrenzten Teamgröße konnte das Projekt nicht vollständig umgesetzt werden.&#xA;SnackFarm bietet vielfältige Möglichkeiten für zukünftige Weiterentwicklungen. Dazu gehören neue Missionen und Spielmechaniken, ein Mehrspielermodus, eine präzisere Bewegungserkennung sowie interaktive Hilfen wie Animationen zur Übungsausführung. Ergänzende Usability-Tests können außerdem dazu beitragen, die Benutzerfreundlichkeit und das Spielerlebnis weiter zu optimieren.</description>
-    </item>
-  </channel>
+	<channel>
+		<title>ExergameSnacks on IMI Showtime</title>
+		<link>https://htw-imi-showtime.github.io/staging/ss26/master/m3-exergamesnacks/</link>
+		<description>Recent content in ExergameSnacks on IMI Showtime</description>
+		<generator>Hugo</generator>
+		<language>de-de</language>
+		
+		
+		
+		
+			<atom:link href="https://htw-imi-showtime.github.io/staging/ss26/master/m3-exergamesnacks/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Process</title>
+				<link>https://htw-imi-showtime.github.io/staging/ss26/master/m3-exergamesnacks/process/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://htw-imi-showtime.github.io/staging/ss26/master/m3-exergamesnacks/process/</guid>
+				<description>&lt;section&gt;&#xA;    &lt;h3&gt;&#xA;        &#xA;            Prozess und Ergebnis&#xA;        &#xA;    &lt;/h3&gt;&#xA;    &lt;div class=&#34;spacer&#34;&gt;&lt;/div&gt;&#xA;    &lt;div class=&#34;content&#34;&gt;&#xA;        &lt;h2 id=&#34;prozessablauf&#34;&gt;Prozessablauf&lt;/h2&gt;&#xA;&lt;p&gt;Das Projekt begann mit einer Konzeptionsphase. In dieser Phase wurden unter anderem Personas, User Stories, User Flows, die Spielgeschichte (Game Story) sowie ein ERD-Modell zur Datenbankplanung erstellt. Diese Grundlagen dienten als Basis für die weitere Entwicklung der Anwendung.&#xA;Anschließend setzte sich das Team zunächst mit den Technologien auseinander, die im Projekt verwendet werden sollten. Ziel war es, sich mit den eingesetzten Frameworks und Werkzeugen vertraut zu machen, bevor die eigentliche technische Umsetzung begann.&#xA;Um ein einheitliches und benutzerfreundliches Design sicherzustellen, wurden zunächst mehrere Prototypen entwickelt. Nach der Bewertung der verschiedenen Entwürfe wurde ein finales Design ausgewählt und anschließend Schritt für Schritt implementiert.&lt;/p&gt;&#xA;&lt;p&gt;Das Projekt wurde nach der Scrum-Methode organisiert. Jede Woche fanden zwei regelmäßige Meetings statt: ein Meeting mit den Betreuern sowie ein internes Meeting zwischen den drei Teammitgliedern. Ein Sprint dauerte jeweils eine Woche. Innerhalb jedes Sprints war jedes Teammitglied selbst dafür verantwortlich, seine Aufgaben zu planen, umzusetzen und den Fortschritt im Team zu kommunizieren.&lt;/p&gt;&#xA;&lt;figure&gt;&#xA;    &lt;img src=&#34;https://htw-imi-showtime.github.io/staging/ss26/master/m3-exergamesnacks/screenshots/roadmap.png&#34; alt=&#34;Zeit- und Projektmanagement nach der Reduktion der Teamgröße&#34;&gt;&#xA;&lt;figcaption&gt; Zeitmanagement&lt;/figcaption&gt;&#xA;&lt;/figure&gt;&#xA;&lt;h2 id=&#34;ergebnisse&#34;&gt;Ergebnisse&lt;/h2&gt;&#xA;&lt;p&gt;Das Ergebnis ist nicht nur eine funktionierende Anwendung, sondern auch wertvolle praktische Erfahrung im Bereich Body Tracking, Projektmanagement und Teamarbeit. Mit SnackFarm entstand ein sogenanntes Exergame, also ein Spiel, das körperliche Aktivität mit spielerischen Elementen verbindet. Ziel ist es, körperliche Aktivität unauffällig in den Alltag zu integrieren, indem die Spieler während einer Mission verschiedene Übungen ausführen, ohne den Eindruck einer klassischen Fitness-App zu haben. Statt sportlicher Leistung stehen Spielspaß, Motivation und das Erreichen neuer Highscores im Vordergrund.&lt;/p&gt;&#xA;&#xA;    &lt;/div&gt;&#xA;&lt;/section&gt;</description>
+			</item>
+			<item>
+				<title>Features</title>
+				<link>https://htw-imi-showtime.github.io/staging/ss26/master/m3-exergamesnacks/features/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://htw-imi-showtime.github.io/staging/ss26/master/m3-exergamesnacks/features/</guid>
+				<description>&lt;section&gt;&#xA;    &lt;h3&gt;&#xA;        &#xA;            Features&#xA;        &#xA;    &lt;/h3&gt;&#xA;    &lt;div class=&#34;spacer&#34;&gt;&lt;/div&gt;&#xA;    &lt;div class=&#34;content&#34;&gt;&#xA;        &lt;h2 id=&#34;was-enthält-die-app&#34;&gt;Was enthält die App?&lt;/h2&gt;&#xA;&lt;p&gt;Während des Spiels erkennt die Kamera verschiedene Übungen wie Squats, High Knees, Jumping Jacks oder Butt Kicks in Echtzeit. Jede Bewegung hilft dabei, die Mission zu erfüllen. In SnackFarm geht es darum, einen Bauernhof zu retten und möglichst viele Hühner zu retten.&lt;/p&gt;&#xA;&lt;p&gt;Nach jeder Spielrunde werden die wichtigsten Ergebnisse im Spielverlauf gespeichert. Dort sehen die Spieler ihre Punkte, die Anzahl der geretteten Hühner, die ausgeführten Übungen und die durchschnittliche Zeit, um ein Huhn zu retten. Der Fokus liegt auf dem Spiel und nicht auf Fitness.&lt;/p&gt;&#xA;&lt;p&gt;Gleichzeitig bleibt der Wettbewerbsgeist erhalten, denn die Statistiken und die Möglichkeit, eine Mission erneut zu spielen, motivieren dazu, den eigenen Rekord immer wieder zu verbessern.&lt;/p&gt;&#xA;&lt;p&gt;Erinnerungen können eingestellt werden, um lange Sitzphasen im Büro oder an der Universität zu unterbrechen. Eine kurze Spielrunde reicht aus, um sich zu bewegen und neue Energie zu tanken, ohne den Alltag zu stören.&lt;/p&gt;&#xA;&lt;p&gt;Passende Hintergrundmusik begleitet jede Spielrunde und macht das Spielerlebnis noch spannender. So verbindet SnackFarm Bewegung und Unterhaltung und hilft den Spielern, ganz nebenbei aktiver zu werden.&lt;/p&gt;&#xA;&#xA;    &lt;/div&gt;&#xA;&lt;/section&gt;</description>
+			</item>
+			<item>
+				<title>Future</title>
+				<link>https://htw-imi-showtime.github.io/staging/ss26/master/m3-exergamesnacks/future/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://htw-imi-showtime.github.io/staging/ss26/master/m3-exergamesnacks/future/</guid>
+				<description>&lt;section&gt;&#xA;    &lt;h3&gt;&#xA;        &#xA;            Ausblick&#xA;        &#xA;    &lt;/h3&gt;&#xA;    &lt;div class=&#34;spacer&#34;&gt;&lt;/div&gt;&#xA;    &lt;div class=&#34;content&#34;&gt;&#xA;        &lt;h2 id=&#34;wie-geht-es-weiter&#34;&gt;Wie geht es weiter?&lt;/h2&gt;&#xA;&lt;p&gt;Aufgrund der begrenzten Teamgröße konnte das Projekt nicht vollständig umgesetzt werden.&lt;/p&gt;&#xA;&lt;p&gt;SnackFarm bietet vielfältige Möglichkeiten für zukünftige Weiterentwicklungen. Dazu gehören neue Missionen und Spielmechaniken, ein Mehrspielermodus, eine präzisere Bewegungserkennung sowie interaktive Hilfen wie Animationen zur Übungsausführung. Ergänzende Usability-Tests können außerdem dazu beitragen, die Benutzerfreundlichkeit und das Spielerlebnis weiter zu optimieren.&lt;/p&gt;&#xA;&#xA;    &lt;/div&gt;&#xA;&lt;/section&gt;</description>
+			</item>
+	</channel>
 </rss>

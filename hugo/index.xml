@@ -1,18 +1,22 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Hugoes on IMI Showtime</title>
-    <link>https://htw-imi-showtime.github.io/staging/hugo/</link>
-    <description>Recent content in Hugoes on IMI Showtime</description>
-    <generator>Hugo</generator>
-    <language>de-de</language>
-    <atom:link href="https://htw-imi-showtime.github.io/staging/hugo/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Showtime Website History</title>
-      <link>https://htw-imi-showtime.github.io/staging/hugo/history/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://htw-imi-showtime.github.io/staging/hugo/history/</guid>
-      <description>For now, this is a gitinfo tryout:&#xA;(see https://gohugo.io/methods/page/gitinfo/)&#xA;GitInfo: Gitinfo: AbbreviatedHash: ddf7be1 AuthorDate: 2026-12-15 AuthorEmail: algazaeery@tu-berlin.de AuthorName: MalikAH-Algazaeery CommitDate: 2026-12-15 Hash: ddf7be1e23c0468eaa57f97bfb361922b4013d53 Subject: die Option transpiler libsass entfernt. Dart Sass ist inzwischen der Standard in Hugo. </description>
-    </item>
-  </channel>
+	<channel>
+		<title>Hugoes on IMI Showtime</title>
+		<link>https://htw-imi-showtime.github.io/staging/hugo/</link>
+		<description>Recent content in Hugoes on IMI Showtime</description>
+		<generator>Hugo</generator>
+		<language>de-de</language>
+		
+		
+		
+		
+			<atom:link href="https://htw-imi-showtime.github.io/staging/hugo/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Showtime Website History</title>
+				<link>https://htw-imi-showtime.github.io/staging/hugo/history/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://htw-imi-showtime.github.io/staging/hugo/history/</guid>
+				<description>&lt;p&gt;For now, this is a gitinfo tryout:&lt;/p&gt;&#xA;&lt;p&gt;(see &lt;a href=&#34;https://gohugo.io/methods/page/gitinfo/&#34;&gt;https://gohugo.io/methods/page/gitinfo/&lt;/a&gt;)&lt;/p&gt;&#xA;&lt;h2 id=&#34;gitinfo&#34;&gt;GitInfo:&lt;/h2&gt;&#xA;&#xA;&#xA;&#xA;&lt;p&gt;Gitinfo: &#xA;&lt;/p&gt;&lt;p&gt;AbbreviatedHash: 99aa4de &#xA;&lt;/p&gt;&lt;p&gt;AuthorDate: 2026-12-16 &#xA;&lt;/p&gt;&lt;p&gt;AuthorEmail: algazaeery@tu-berlin.de &#xA;&lt;/p&gt;&lt;p&gt;AuthorName: MalikAH-Algazaeery &#xA;&lt;/p&gt;&lt;p&gt;CommitDate: 2026-12-16 &#xA;&lt;/p&gt;&lt;p&gt;Hash: 99aa4de25a5d04fd5e687b31ba23bf1c441fd5aa &#xA;&lt;/p&gt;&lt;p&gt;Subject: edit C:\Users\admin\showtime-website\.github\workflows\deploy-staging.yml &#xA;&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

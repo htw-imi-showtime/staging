@@ -1,32 +1,36 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>PlapperDu on IMI Showtime</title>
-    <link>https://htw-imi-showtime.github.io/staging/ws25/bachelor/b1-sprachentwicklungsapp/</link>
-    <description>Recent content in PlapperDu on IMI Showtime</description>
-    <generator>Hugo</generator>
-    <language>de-de</language>
-    <atom:link href="https://htw-imi-showtime.github.io/staging/ws25/bachelor/b1-sprachentwicklungsapp/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Process</title>
-      <link>https://htw-imi-showtime.github.io/staging/ws25/bachelor/b1-sprachentwicklungsapp/development/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://htw-imi-showtime.github.io/staging/ws25/bachelor/b1-sprachentwicklungsapp/development/</guid>
-      <description>Process PlapperDu began with enthusiastic brainstorming and a flood of concepts. Initially, we aimed to map out everything perfectly, translating every idea into comprehensive UI prototypes, requirements and database models. However, we quickly realized that this waterfall approach was too time-consuming and inefficient, as constant changes made our detailed planning obsolete.&#xA;We shifted toward Agile development, adopting a build first, refine later strategy. Instead of over-planning, we focused on implementing core features like user authentication and standardized language assessments.</description>
-    </item>
-    <item>
-      <title>Features</title>
-      <link>https://htw-imi-showtime.github.io/staging/ws25/bachelor/b1-sprachentwicklungsapp/features/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://htw-imi-showtime.github.io/staging/ws25/bachelor/b1-sprachentwicklungsapp/features/</guid>
-      <description>Features Dashboard&#xA;Get a quick overview of your ongoing learning modules or weekly challenge, open language assessments and daily activities.&#xA;Milestones and Badges: Capture and celebrate every important step in your and your child&amp;rsquo;s language development journey with Milestones and Badges.&#xA;Learning Modules&#xA;Access short, interactive lessons that teach you how to support language learning in your everyday life.&#xA;Challenges&#xA;Discover playful weekly tasks that turn your daily routines into effective language-building moments.</description>
-    </item>
-    <item>
-      <title>Tools</title>
-      <link>https://htw-imi-showtime.github.io/staging/ws25/bachelor/b1-sprachentwicklungsapp/tools/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://htw-imi-showtime.github.io/staging/ws25/bachelor/b1-sprachentwicklungsapp/tools/</guid>
-      <description>Tech Stack Django We used Django as our server-side framework for managing core business logic, secure user authentication and ensuring reliable data persistence.&#xA;Vue.js For the frontend development, we utilized Vue.js to implement a reactive and interactive user interface.&#xA;Nuxt.js Nuxt is a framework built on top of Vue.js. It provides built-in features such as automatic routing and server-side rendering (SSR), which allowed us to create a more efficient and seamless frontend.</description>
-    </item>
-  </channel>
+	<channel>
+		<title>PlapperDu on IMI Showtime</title>
+		<link>https://htw-imi-showtime.github.io/staging/ws25/bachelor/b1-sprachentwicklungsapp/</link>
+		<description>Recent content in PlapperDu on IMI Showtime</description>
+		<generator>Hugo</generator>
+		<language>de-de</language>
+		
+		
+		
+		
+			<atom:link href="https://htw-imi-showtime.github.io/staging/ws25/bachelor/b1-sprachentwicklungsapp/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Process</title>
+				<link>https://htw-imi-showtime.github.io/staging/ws25/bachelor/b1-sprachentwicklungsapp/development/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://htw-imi-showtime.github.io/staging/ws25/bachelor/b1-sprachentwicklungsapp/development/</guid>
+				<description>&lt;section&gt;&#xA;    &lt;h3&gt;&#xA;        &#xA;            Process&#xA;        &#xA;    &lt;/h3&gt;&#xA;    &lt;div class=&#34;spacer&#34;&gt;&lt;/div&gt;&#xA;    &lt;div class=&#34;content&#34;&gt;&#xA;        &lt;p&gt;PlapperDu began with enthusiastic brainstorming and a flood of concepts. Initially, we aimed to map out everything perfectly, translating every idea into comprehensive UI prototypes, requirements and database models. However, we quickly realized that this waterfall approach was too time-consuming and inefficient, as constant changes made our detailed planning obsolete.&lt;/p&gt;&#xA;&lt;p&gt;We shifted toward Agile development, adopting a build first, refine later strategy. Instead of over-planning, we focused on implementing core features like user authentication and standardized language assessments. This feedback-driven approach allowed us to iterate quickly and maintain constant alignment with our team and product owners.&lt;/p&gt;&#xA;&lt;p&gt;Staying adaptable was key. We frequently reworked or discarded features to meet the product owners&amp;rsquo; vision while staying within the technical scope. This iterative process allowed us to refine the project according to real expectations.&lt;/p&gt;&#xA;&lt;p&gt;In the final stage, we focused on app consistency and usability. By polishing the user interface and ensuring a unified design language, we created a seamless experience. Our goal was to ensure that parents can navigate the app intuitively, focusing on what matters most without any technical hurdles, which is their child&amp;rsquo;s progress.&lt;/p&gt;&#xA;&#xA;    &lt;/div&gt;&#xA;&lt;/section&gt;</description>
+			</item>
+			<item>
+				<title>Features</title>
+				<link>https://htw-imi-showtime.github.io/staging/ws25/bachelor/b1-sprachentwicklungsapp/features/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://htw-imi-showtime.github.io/staging/ws25/bachelor/b1-sprachentwicklungsapp/features/</guid>
+				<description>&lt;section&gt;&#xA;    &lt;h3&gt;&#xA;        &#xA;            Features&#xA;        &#xA;    &lt;/h3&gt;&#xA;    &lt;div class=&#34;spacer&#34;&gt;&lt;/div&gt;&#xA;    &lt;div class=&#34;content&#34;&gt;&#xA;        &lt;figure&gt;&#xA;    &lt;img src=&#34;https://htw-imi-showtime.github.io/staging/ws25/bachelor/b1-sprachentwicklungsapp/images/overview_app2.webp&#34; alt=&#34;pages of the app&#34;&gt;&#xA;&lt;/figure&gt;&#xA;&lt;p&gt;&lt;strong&gt;Dashboard&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Get a quick overview of your ongoing learning modules or weekly challenge, open language assessments and daily activities.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Milestones and Badges:&lt;/strong&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Capture and celebrate every important step in your and your child&amp;rsquo;s language development journey with Milestones and Badges.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Learning Modules&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Access short, interactive lessons that teach you how to support language learning in your everyday life.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Challenges&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Discover playful weekly tasks that turn your daily routines into effective language-building moments.&lt;/p&gt;&#xA;&lt;figure&gt;&#xA;    &lt;img src=&#34;https://htw-imi-showtime.github.io/staging/ws25/bachelor/b1-sprachentwicklungsapp/images/learn_dash_challenge.webp&#34; alt=&#34;pages of the app&#34;&gt;&#xA;&lt;/figure&gt;&#xA;&lt;p&gt;&lt;strong&gt;Progress&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Vocabulary Tracker:&lt;/strong&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Track every new word or sentence your child learns and watch their personal digital dictionary grow.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Language Diary:&lt;/strong&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Keep a personal journal of special moments and notes on your language journey.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Standardized Language Assessments:&lt;/strong&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Complete standardized language assessments directly in the app to monitor developmental progress.&lt;/p&gt;&#xA;&lt;figure&gt;&#xA;    &lt;img src=&#34;https://htw-imi-showtime.github.io/staging/ws25/bachelor/b1-sprachentwicklungsapp/images/progress_2.webp&#34; alt=&#34;progress page&#34;&gt;&#xA;&lt;/figure&gt;&#xA;&lt;p&gt;&lt;strong&gt;Family Access&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Language learning is a team effort. Invite your partner, grandparents or caregivers to join your family group on the app so everyone can contribute to and keep an eye on the child&amp;rsquo;s language development.&lt;/p&gt;&#xA;&lt;figure&gt;&#xA;    &lt;img src=&#34;https://htw-imi-showtime.github.io/staging/ws25/bachelor/b1-sprachentwicklungsapp/images/profile.webp&#34; alt=&#34;profile page&#34;&gt;&#xA;&lt;/figure&gt;&#xA;&#xA;    &lt;/div&gt;&#xA;&lt;/section&gt;</description>
+			</item>
+			<item>
+				<title>Tools</title>
+				<link>https://htw-imi-showtime.github.io/staging/ws25/bachelor/b1-sprachentwicklungsapp/tools/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://htw-imi-showtime.github.io/staging/ws25/bachelor/b1-sprachentwicklungsapp/tools/</guid>
+				<description>&lt;section&gt;&#xA;    &lt;h3&gt;&#xA;        &#xA;            Tech Stack&#xA;        &#xA;    &lt;/h3&gt;&#xA;    &lt;div class=&#34;spacer&#34;&gt;&lt;/div&gt;&#xA;    &lt;div class=&#34;content&#34;&gt;&#xA;        &lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Django&lt;/strong&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;We used Django as our server-side framework for managing core business logic, secure user authentication and ensuring reliable data persistence.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Vue.js&lt;/strong&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;For the frontend development, we utilized Vue.js to implement a reactive and interactive user interface.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Nuxt.js&lt;/strong&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Nuxt is a framework built on top of Vue.js. It provides built-in features such as automatic routing and server-side rendering (SSR), which allowed us to create a more efficient and seamless frontend.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Pinia&lt;/strong&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;For consistent data flow across the application, we implemented Pinia as our state management tool. This ensured that all components remained synchronized.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Figma/ Canva/ Freeform&lt;/strong&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;For the design and user interface, we used Figma, Canva and Freeform. While Freeform provided a quick way to draft initial designs, we used Figma for the detailed UI and Canva for creating visual assets.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Miro&lt;/strong&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Miro initially served as our digital whiteboard for brainstorming, conceptual mapping and collecting new ideas during the early stages of the project.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Communication &amp;amp; Collaboration&lt;/strong&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;For managing tasks and staying in touch, we used GitLab for version control and Discord and Zoom for meetings and regular updates.&lt;/p&gt;&#xA;&#xA;    &lt;/div&gt;&#xA;&lt;/section&gt;</description>
+			</item>
+	</channel>
 </rss>

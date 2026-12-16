@@ -1,32 +1,36 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Agentic AI in virtual worlds on IMI Showtime</title>
-    <link>https://htw-imi-showtime.github.io/staging/ss26/master/m2-agenticai-in-virtual-worlds/</link>
-    <description>Recent content in Agentic AI in virtual worlds on IMI Showtime</description>
-    <generator>Hugo</generator>
-    <language>de-de</language>
-    <atom:link href="https://htw-imi-showtime.github.io/staging/ss26/master/m2-agenticai-in-virtual-worlds/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Features</title>
-      <link>https://htw-imi-showtime.github.io/staging/ss26/master/m2-agenticai-in-virtual-worlds/features/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://htw-imi-showtime.github.io/staging/ss26/master/m2-agenticai-in-virtual-worlds/features/</guid>
-      <description>Embodied AI &amp;amp; 3D Environment Gamified Collaboration &amp;amp; Delegation&#xA;The prototype offers an interactive alternative to traditional educational apps by placing users in a 3D kitchen. Users can either engage in hands-on cooking by following dynamic recipes or delegate complex tasks to the AI virtual chef, creating a cooperative learning environment.&#xA;3D Spatial Awareness&#xA;The AI assistant is not just a disembodied voice - it is a spatially aware entity within the Unity environment.</description>
-    </item>
-    <item>
-      <title>Process</title>
-      <link>https://htw-imi-showtime.github.io/staging/ss26/master/m2-agenticai-in-virtual-worlds/process/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://htw-imi-showtime.github.io/staging/ss26/master/m2-agenticai-in-virtual-worlds/process/</guid>
-      <description>Research The project began by exploring the technical feasibility of embedding Agentic AI into a virtual space to communicate food4future’s sustainability research. We analyzed state-of-the-art models like SIMA 2 and prioritized fast, local Speech-to-Text (STT) and Text-to-Speech (TTS) alternatives over cloud services to eliminate latency and API costs.&#xA;Concurrently, we conducted UX research using personas and empathy maps to define our audience. We identified hobby cooks as our ideal users, as they benefit most from the AI&amp;rsquo;s step-by-step guidance.</description>
-    </item>
-    <item>
-      <title>Tools</title>
-      <link>https://htw-imi-showtime.github.io/staging/ss26/master/m2-agenticai-in-virtual-worlds/tools/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://htw-imi-showtime.github.io/staging/ss26/master/m2-agenticai-in-virtual-worlds/tools/</guid>
-      <description>Concept, Design &amp;amp; Version Control Miro&#xA;Used for early brainstorming and concept development. Its infinite canvas was ideal for mapping out complex conversational user flows and documenting design decisions simultaneously.&#xA;Mermaid&#xA;Used to create system architectures and flowcharts directly from text-based syntax. This ensured our technical documentation was version-controllable and easily maintainable as the AI evolved.&#xA;GitLab&#xA;Our primary platform for version control, code reviews, and issue tracking. It allowed the team to efficiently manage the separate workflows of the Unity frontend and Python backend.</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Agentic AI in virtual worlds on IMI Showtime</title>
+		<link>https://htw-imi-showtime.github.io/staging/ss26/master/m2-agenticai-in-virtual-worlds/</link>
+		<description>Recent content in Agentic AI in virtual worlds on IMI Showtime</description>
+		<generator>Hugo</generator>
+		<language>de-de</language>
+		
+		
+		
+		
+			<atom:link href="https://htw-imi-showtime.github.io/staging/ss26/master/m2-agenticai-in-virtual-worlds/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Features</title>
+				<link>https://htw-imi-showtime.github.io/staging/ss26/master/m2-agenticai-in-virtual-worlds/features/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://htw-imi-showtime.github.io/staging/ss26/master/m2-agenticai-in-virtual-worlds/features/</guid>
+				<description>&lt;section&gt;&#xA;    &lt;h3&gt;&#xA;        &#xA;            Embodied AI &amp;amp; 3D Environment&#xA;        &#xA;    &lt;/h3&gt;&#xA;    &lt;div class=&#34;spacer&#34;&gt;&lt;/div&gt;&#xA;    &lt;div class=&#34;content&#34;&gt;&#xA;        &lt;p&gt;&lt;strong&gt;Gamified Collaboration &amp;amp; Delegation&lt;/strong&gt;&lt;br&gt;&#xA;The prototype offers an interactive alternative to traditional educational apps by placing users in a 3D kitchen. Users can either engage in hands-on cooking by following dynamic recipes or delegate complex tasks to the AI virtual chef, creating a cooperative learning environment.&lt;/p&gt;&#xA;&lt;div class=&#34;mediathek-embed&#34;&gt;&#xA;&lt;div class=&#34;mediathek-player&#34;&gt;&#xA;&lt;img src = &#34;https://htw-imi-showtime.github.io/staging/img/16x9.png&#34; alt=&#34;video placeholder&#34;&gt;&#xA;&lt;iframe src=&#34;https://mediathek.htw-berlin.de/media/embed?key=b4fecb4cd2e1ff4d5708ea64fd5051d3&amp;responsive=true&amp;autoplay=false&amp;t=0&#34; frameborder=&#34;0&#34; allowfullscreen=&#34;allowfullscreen&#34; allowtransparency=&#34;true&#34; scrolling=&#34;no&#34;&gt;&lt;/iframe&gt;&#xA;&lt;/div&gt;&#xA;&lt;/div&gt;&#xA;&lt;p&gt;&lt;strong&gt;3D Spatial Awareness&lt;/strong&gt;&lt;br&gt;&#xA;The AI assistant is not just a disembodied voice - it is a spatially aware entity within the Unity environment. The virtual chef understands the layout of the kitchen, knows the locations of ingredients and tools, and can actively guide users through the physical space.&lt;/p&gt;&#xA;&lt;div class=&#34;mediathek-embed&#34;&gt;&#xA;&lt;div class=&#34;mediathek-player&#34;&gt;&#xA;&lt;img src = &#34;https://htw-imi-showtime.github.io/staging/img/16x9.png&#34; alt=&#34;video placeholder&#34;&gt;&#xA;&lt;iframe src=&#34;https://mediathek.htw-berlin.de/media/embed?key=3cee8370c084917b78c5662517816ac1&amp;responsive=true&amp;autoplay=false&amp;t=0&#34; frameborder=&#34;0&#34; allowfullscreen=&#34;allowfullscreen&#34; allowtransparency=&#34;true&#34; scrolling=&#34;no&#34;&gt;&lt;/iframe&gt;&#xA;&lt;/div&gt;&#xA;&lt;/div&gt;&#xA;&#xA;    &lt;/div&gt;&#xA;&lt;/section&gt;</description>
+			</item>
+			<item>
+				<title>Process</title>
+				<link>https://htw-imi-showtime.github.io/staging/ss26/master/m2-agenticai-in-virtual-worlds/process/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://htw-imi-showtime.github.io/staging/ss26/master/m2-agenticai-in-virtual-worlds/process/</guid>
+				<description>&lt;style&gt;&#xD;&#xA;main.project figure img + figcaption {&#xD;&#xA;    margin-left: 0;&#xD;&#xA;    text-align: center;&#xD;&#xA;}&#xD;&#xA;&lt;/style&gt;&#xD;&#xA;&lt;section&gt;&#xA;    &lt;h3&gt;&#xA;        &#xA;            Research&#xA;        &#xA;    &lt;/h3&gt;&#xA;    &lt;div class=&#34;spacer&#34;&gt;&lt;/div&gt;&#xA;    &lt;div class=&#34;content&#34;&gt;&#xA;        &lt;p&gt;The project began by exploring the technical feasibility of embedding Agentic AI into a virtual space to communicate food4future’s sustainability research. We analyzed state-of-the-art models like SIMA 2 and prioritized fast, local Speech-to-Text (STT) and Text-to-Speech (TTS) alternatives over cloud services to eliminate latency and API costs.&lt;br&gt;&#xA;Concurrently, we conducted UX research using personas and empathy maps to define our audience. We identified hobby cooks as our ideal users, as they benefit most from the AI&amp;rsquo;s step-by-step guidance. Finally, we planned the practical integration of novel ingredients (algae, crickets) into interactive recipes, documenting all concepts centrally in Miro.&lt;/p&gt;&#xA;&lt;figure&gt;&#xA;    &lt;img src=&#34;https://htw-imi-showtime.github.io/staging/ss26/master/m2-agenticai-in-virtual-worlds/project_images/crazy8.png&#34; alt=&#34;Idea matrix plotting concepts by feasibility and originality&#34;&gt;&#xA;&lt;figcaption&gt;Crazy 8s ideas mapped onto a feasibility-originality matrix&lt;/figcaption&gt;&#xA;&lt;/figure&gt;&#xA;&lt;figure&gt;&#xA;    &lt;img src=&#34;https://htw-imi-showtime.github.io/staging/ss26/master/m2-agenticai-in-virtual-worlds/project_images/tetrade.png&#34; alt=&#34;Miro board applying Schell&amp;#39;s Elemental Tetrad with Aesthetics, Story, Mechanics and Technology at the centre, surrounded by sticky notes&#34;&gt;&#xA;&lt;figcaption&gt;Balancing mechanics, story, aesthetics and technology using Schell&amp;#39;s Elemental Tetrad&lt;/figcaption&gt;&#xA;&lt;/figure&gt;&#xA;&lt;figure&gt;&#xA;    &lt;img src=&#34;https://htw-imi-showtime.github.io/staging/ss26/master/m2-agenticai-in-virtual-worlds/project_images/personas.png&#34; alt=&#34;Two user persona profiles listing their goals, pains and motivations&#34;&gt;&#xA;&lt;figcaption&gt;User personas guiding the design: Elena the Home Cook and Marcus the Social Foodie&lt;/figcaption&gt;&#xA;&lt;/figure&gt;&#xA;    &lt;/div&gt;&#xA;&lt;/section&gt;</description>
+			</item>
+			<item>
+				<title>Tools</title>
+				<link>https://htw-imi-showtime.github.io/staging/ss26/master/m2-agenticai-in-virtual-worlds/tools/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://htw-imi-showtime.github.io/staging/ss26/master/m2-agenticai-in-virtual-worlds/tools/</guid>
+				<description>&lt;figure&gt;&#xA;    &lt;img src=&#34;https://htw-imi-showtime.github.io/staging/ss26/master/m2-agenticai-in-virtual-worlds/project_images/techstack.jpg&#34; alt=&#34;Tech stack overview by category&#34;&gt;&#xA;&#xA;&lt;/figure&gt;&#xA;&#xA;&lt;section&gt;&#xA;    &lt;h3&gt;&#xA;        &#xA;            Concept, Design &amp;amp; Version Control&#xA;        &#xA;    &lt;/h3&gt;&#xA;    &lt;div class=&#34;spacer&#34;&gt;&lt;/div&gt;&#xA;    &lt;div class=&#34;content&#34;&gt;&#xA;        &lt;p&gt;&lt;strong&gt;&lt;a href=&#34;https://miro.com/&#34;&gt;Miro&lt;/a&gt;&lt;/strong&gt;&lt;br&gt;&#xA;Used for early brainstorming and concept development. Its infinite canvas was ideal for mapping out complex conversational user flows and documenting design decisions simultaneously.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;https://mermaid.js.org/&#34;&gt;Mermaid&lt;/a&gt;&lt;/strong&gt;&lt;br&gt;&#xA;Used to create system architectures and flowcharts directly from text-based syntax. This ensured our technical documentation was version-controllable and easily maintainable as the AI evolved.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;https://about.gitlab.com/&#34;&gt;GitLab&lt;/a&gt;&lt;/strong&gt;&lt;br&gt;&#xA;Our primary platform for version control, code reviews, and issue tracking. It allowed the team to efficiently manage the separate workflows of the Unity frontend and Python backend.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;https://discord.com/&#34;&gt;Discord&lt;/a&gt;&lt;/strong&gt;&lt;br&gt;&#xA;Our primary communication platform. It provided structured channels and video calls to ensure seamless daily collaboration and resource sharing between frontend and backend developers.&lt;/p&gt;&#xA;&#xA;    &lt;/div&gt;&#xA;&lt;/section&gt;</description>
+			</item>
+	</channel>
 </rss>

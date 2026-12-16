@@ -1,32 +1,36 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>BundesEcho on IMI Showtime</title>
-    <link>https://htw-imi-showtime.github.io/staging/ws25/master/m4-bundesecho/</link>
-    <description>Recent content in BundesEcho on IMI Showtime</description>
-    <generator>Hugo</generator>
-    <language>de-de</language>
-    <atom:link href="https://htw-imi-showtime.github.io/staging/ws25/master/m4-bundesecho/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Features</title>
-      <link>https://htw-imi-showtime.github.io/staging/ws25/master/m4-bundesecho/features/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://htw-imi-showtime.github.io/staging/ws25/master/m4-bundesecho/features/</guid>
-      <description>Intelligent Data Pipeline Automated Collection&#xA;BundesEcho continuously synchronizes with the source platform to ingest newly published citizen Q&amp;amp;A threads, keeping analyses up to date.&#xA;NLP Enrichment&#xA;Each entry is automatically analyzed and enriched with structured signals:&#xA;Context: Education and professional background Topics: Assignment to core policy areas Rhetorical Clarity: Direct, Vague, or Evasive Positioning: Directional stance detection Semantic Representation&#xA;All entries are embedded as semantic vectors, enabling meaning-based search and powering the RAG features.</description>
-    </item>
-    <item>
-      <title>Process</title>
-      <link>https://htw-imi-showtime.github.io/staging/ws25/master/m4-bundesecho/process/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://htw-imi-showtime.github.io/staging/ws25/master/m4-bundesecho/process/</guid>
-      <description>Research &amp;amp; Conception Research&#xA;We started with a review of academic work on political data visualization and civic tech to ground the project in established practices. In parallel, we evaluated the abgeordnetenwatch.de API to assess data structure, coverage, and long-term viability.&#xA;Conception&#xA;Insights from research fed into collaborative ideation sessions. Using Miro, we mapped user goals and exploration paths, tested different interaction concepts, and translated them into low-fidelity sketches that defined the initial direction of the platform.</description>
-    </item>
-    <item>
-      <title>Tools</title>
-      <link>https://htw-imi-showtime.github.io/staging/ws25/master/m4-bundesecho/tools/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://htw-imi-showtime.github.io/staging/ws25/master/m4-bundesecho/tools/</guid>
-      <description>Concept, Design &amp;amp; Version Control Miro&#xA;Used during early project phases for collaborative brainstorming, idea mapping, and documenting conceptual decisions.&#xA;Figma&#xA;Served as the central design tool for UI concepts, component libraries, style guides, and the final high-fidelity interface.&#xA;Diagrams.net&#xA;Used to model the database structure through entity-relationship diagrams.&#xA;Postman&#xA;Primary tool for testing, validating, and debugging API endpoints during backend development.&#xA;Hugging Face&#xA;Used for researching and evaluating NLP and embedding models for data augmentation and RAG experiments.</description>
-    </item>
-  </channel>
+	<channel>
+		<title>BundesEcho on IMI Showtime</title>
+		<link>https://htw-imi-showtime.github.io/staging/ws25/master/m4-bundesecho/</link>
+		<description>Recent content in BundesEcho on IMI Showtime</description>
+		<generator>Hugo</generator>
+		<language>de-de</language>
+		
+		
+		
+		
+			<atom:link href="https://htw-imi-showtime.github.io/staging/ws25/master/m4-bundesecho/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Features</title>
+				<link>https://htw-imi-showtime.github.io/staging/ws25/master/m4-bundesecho/features/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://htw-imi-showtime.github.io/staging/ws25/master/m4-bundesecho/features/</guid>
+				<description>&lt;section&gt;&#xA;    &lt;h3&gt;&#xA;        &#xA;            Intelligent Data Pipeline&#xA;        &#xA;    &lt;/h3&gt;&#xA;    &lt;div class=&#34;spacer&#34;&gt;&lt;/div&gt;&#xA;    &lt;div class=&#34;content&#34;&gt;&#xA;        &lt;p&gt;&lt;strong&gt;Automated Collection&lt;/strong&gt;&lt;br&gt;&#xA;BundesEcho continuously synchronizes with the source platform to ingest newly published citizen Q&amp;amp;A threads, keeping analyses up to date.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;NLP Enrichment&lt;/strong&gt;&lt;br&gt;&#xA;Each entry is automatically analyzed and enriched with structured signals:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Context:&lt;/strong&gt; Education and professional background&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Topics:&lt;/strong&gt; Assignment to core policy areas&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Rhetorical Clarity:&lt;/strong&gt; &lt;em&gt;Direct&lt;/em&gt;, &lt;em&gt;Vague&lt;/em&gt;, or &lt;em&gt;Evasive&lt;/em&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Positioning:&lt;/strong&gt; Directional stance detection&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;strong&gt;Semantic Representation&lt;/strong&gt;&lt;br&gt;&#xA;All entries are embedded as semantic vectors, enabling meaning-based search and powering the RAG features.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Optimized Access&lt;/strong&gt;&lt;br&gt;&#xA;Enriched data and vectors are served via a high-performance API for fast, reliable access.&lt;/p&gt;&#xA;&#xA;    &lt;/div&gt;&#xA;&lt;/section&gt;</description>
+			</item>
+			<item>
+				<title>Process</title>
+				<link>https://htw-imi-showtime.github.io/staging/ws25/master/m4-bundesecho/process/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://htw-imi-showtime.github.io/staging/ws25/master/m4-bundesecho/process/</guid>
+				<description>&lt;section&gt;&#xA;    &lt;h3&gt;&#xA;        &#xA;            Research &amp;amp; Conception&#xA;        &#xA;    &lt;/h3&gt;&#xA;    &lt;div class=&#34;spacer&#34;&gt;&lt;/div&gt;&#xA;    &lt;div class=&#34;content&#34;&gt;&#xA;        &lt;p&gt;&lt;strong&gt;Research&lt;/strong&gt;&lt;br&gt;&#xA;We started with a review of academic work on political data visualization and civic tech to ground the project in established practices. In parallel, we evaluated the &lt;em&gt;abgeordnetenwatch.de&lt;/em&gt; API to assess data structure, coverage, and long-term viability.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Conception&lt;/strong&gt;&lt;br&gt;&#xA;Insights from research fed into collaborative ideation sessions. Using Miro, we mapped user goals and exploration paths, tested different interaction concepts, and translated them into low-fidelity sketches that defined the initial direction of the platform.&lt;/p&gt;&#xA;&#xA;    &lt;/div&gt;&#xA;&lt;/section&gt;</description>
+			</item>
+			<item>
+				<title>Tools</title>
+				<link>https://htw-imi-showtime.github.io/staging/ws25/master/m4-bundesecho/tools/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://htw-imi-showtime.github.io/staging/ws25/master/m4-bundesecho/tools/</guid>
+				<description>&lt;figure&gt;&#xA;    &lt;img src=&#34;https://htw-imi-showtime.github.io/staging/ws25/master/m4-bundesecho/project_images/tools/techstack.jpg&#34; alt=&#34;BundesEcho Tech Stack&#34;&gt;&#xA;&#xA;&lt;/figure&gt;&#xA;&#xA;&lt;section&gt;&#xA;    &lt;h3&gt;&#xA;        &#xA;            Concept, Design &amp;amp; Version Control&#xA;        &#xA;    &lt;/h3&gt;&#xA;    &lt;div class=&#34;spacer&#34;&gt;&lt;/div&gt;&#xA;    &lt;div class=&#34;content&#34;&gt;&#xA;        &lt;p&gt;&lt;strong&gt;&lt;a href=&#34;https://miro.com/&#34;&gt;Miro&lt;/a&gt;&lt;/strong&gt;&lt;br&gt;&#xA;Used during early project phases for collaborative brainstorming, idea mapping, and documenting conceptual decisions.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;https://figma.com/&#34;&gt;Figma&lt;/a&gt;&lt;/strong&gt;&lt;br&gt;&#xA;Served as the central design tool for UI concepts, component libraries, style guides, and the final high-fidelity interface.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;https://app.diagrams.net/&#34;&gt;Diagrams.net&lt;/a&gt;&lt;/strong&gt;&lt;br&gt;&#xA;Used to model the database structure through entity-relationship diagrams.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;https://www.postman.com/&#34;&gt;Postman&lt;/a&gt;&lt;/strong&gt;&lt;br&gt;&#xA;Primary tool for testing, validating, and debugging API endpoints during backend development.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;https://huggingface.co/&#34;&gt;Hugging Face&lt;/a&gt;&lt;/strong&gt;&lt;br&gt;&#xA;Used for researching and evaluating NLP and embedding models for data augmentation and RAG experiments.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;https://gitlab.com&#34;&gt;GitLab&lt;/a&gt;&lt;/strong&gt;&lt;br&gt;&#xA;Central platform for version control and project coordination. Repositories for frontend and backend were managed alongside a Kanban board for task tracking and sprint planning.&lt;/p&gt;&#xA;&#xA;    &lt;/div&gt;&#xA;&lt;/section&gt;</description>
+			</item>
+	</channel>
 </rss>
